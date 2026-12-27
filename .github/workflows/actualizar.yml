@@ -1,0 +1,35 @@
+name: Actualizar Predicciones NFL
+
+on:
+  workflow_dispatch:
+  schedule:
+    - cron: '0 14 * * 2,5,0'
+
+permissions:
+  contents: write
+
+jobs:
+  calcular:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Descargar repositorio
+        uses: actions/checkout@v4
+
+      - name: Configurar Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+
+      - name: Instalar librerias de ciencia de datos
+        run: pip install pandas numpy pyarrow scikit-learn xgboost requests
+
+      - name: Ejecutar modelo NFL y Monte Carlo
+        run: python modelo_nfl.py
+
+      - name: Guardar predicciones.json en GitHub
+        run: |
+          git config user.name "Motor NFL Bot"
+          git config user.email "actions@github.com"
+          git add predicciones.json
+          git diff --staged --quiet || git commit -m "Actualizacion semanal de predicciones NFL"
+          git push
