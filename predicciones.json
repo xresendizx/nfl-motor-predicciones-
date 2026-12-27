@@ -1,0 +1,894 @@
+{
+  "updated_at": "2026-12-27T22:58:47.459656+00:00",
+  "season": 2026,
+  "week": 16,
+  "simulations_per_game": 10000,
+  "model_metrics": {
+    "validation_accuracy_pct": 66.2,
+    "validation_mae_pts": 9.27,
+    "residual_sigma": 12.0,
+    "training_games": 1091
+  },
+  "games": [
+    {
+      "game_id": "2026_16_HOU_PHI",
+      "gameday": "2026-12-24",
+      "gametime": "20:15",
+      "status": "FINAL",
+      "home_abbr": "PHI",
+      "home_name": "Eagles",
+      "away_abbr": "HOU",
+      "away_name": "Texans",
+      "home_elo": 1361.2,
+      "away_elo": 1502.8,
+      "home_win_prob": 31.9,
+      "away_win_prob": 68.1,
+      "predicted_winner_abbr": "HOU",
+      "predicted_winner_name": "Texans",
+      "predicted_margin_home": -5.63,
+      "projected_score": {
+        "home": 14.9,
+        "away": 20.6
+      },
+      "margin_tiebreaker": {
+        "prob_over_6": 62.7,
+        "prob_6_or_less": 37.3,
+        "recommendation": "MAS_DE_6"
+      },
+      "confidence": "VENTAJA",
+      "upset_alert": false,
+      "vegas_spread_home": -6.5,
+      "factors": [
+        {
+          "label": "Ataque Aéreo (EPA)",
+          "points": -0.06
+        },
+        {
+          "label": "Ataque Terrestre (EPA)",
+          "points": 0.57
+        },
+        {
+          "label": "Defensiva Total (EPA)",
+          "points": -0.38
+        },
+        {
+          "label": "Fuerza Elo y Consistencia",
+          "points": 0.65
+        },
+        {
+          "label": "Localía y Descanso",
+          "points": 2.38
+        },
+        {
+          "label": "Mercado Vegas",
+          "points": -9.08
+        }
+      ]
+    },
+    {
+      "game_id": "2026_16_GB_CHI",
+      "gameday": "2026-12-25",
+      "gametime": "13:00",
+      "status": "FINAL",
+      "home_abbr": "CHI",
+      "home_name": "Bears",
+      "away_abbr": "GB",
+      "away_name": "Packers",
+      "home_elo": 1662.5,
+      "away_elo": 1543.6,
+      "home_win_prob": 69.1,
+      "away_win_prob": 30.9,
+      "predicted_winner_abbr": "CHI",
+      "predicted_winner_name": "Bears",
+      "predicted_margin_home": 5.69,
+      "projected_score": {
+        "home": 26.6,
+        "away": 20.9
+      },
+      "margin_tiebreaker": {
+        "prob_over_6": 63.0,
+        "prob_6_or_less": 37.0,
+        "recommendation": "MAS_DE_6"
+      },
+      "confidence": "VENTAJA",
+      "upset_alert": false,
+      "vegas_spread_home": 3.5,
+      "factors": [
+        {
+          "label": "Ataque Aéreo (EPA)",
+          "points": -0.09
+        },
+        {
+          "label": "Ataque Terrestre (EPA)",
+          "points": 0.3
+        },
+        {
+          "label": "Defensiva Total (EPA)",
+          "points": -0.57
+        },
+        {
+          "label": "Fuerza Elo y Consistencia",
+          "points": -0.03
+        },
+        {
+          "label": "Localía y Descanso",
+          "points": 2.38
+        },
+        {
+          "label": "Mercado Vegas",
+          "points": 2.18
+        }
+      ]
+    },
+    {
+      "game_id": "2026_16_BUF_DEN",
+      "gameday": "2026-12-25",
+      "gametime": "16:30",
+      "status": "FINAL",
+      "home_abbr": "DEN",
+      "home_name": "Broncos",
+      "away_abbr": "BUF",
+      "away_name": "Bills",
+      "home_elo": 1626.4,
+      "away_elo": 1721.1,
+      "home_win_prob": 37.4,
+      "away_win_prob": 62.6,
+      "predicted_winner_abbr": "BUF",
+      "predicted_winner_name": "Bills",
+      "predicted_margin_home": -3.78,
+      "projected_score": {
+        "home": 24.9,
+        "away": 28.6
+      },
+      "margin_tiebreaker": {
+        "prob_over_6": 60.9,
+        "prob_6_or_less": 39.1,
+        "recommendation": "MAS_DE_6"
+      },
+      "confidence": "VENTAJA",
+      "upset_alert": false,
+      "vegas_spread_home": -3.0,
+      "factors": [
+        {
+          "label": "Ataque Aéreo (EPA)",
+          "points": -0.09
+        },
+        {
+          "label": "Ataque Terrestre (EPA)",
+          "points": -0.42
+        },
+        {
+          "label": "Defensiva Total (EPA)",
+          "points": 0.78
+        },
+        {
+          "label": "Fuerza Elo y Consistencia",
+          "points": -0.19
+        },
+        {
+          "label": "Localía y Descanso",
+          "points": 1.82
+        },
+        {
+          "label": "Mercado Vegas",
+          "points": -5.14
+        }
+      ]
+    },
+    {
+      "game_id": "2026_16_LA_SEA",
+      "gameday": "2026-12-25",
+      "gametime": "20:15",
+      "status": "FINAL",
+      "home_abbr": "SEA",
+      "home_name": "Seahawks",
+      "away_abbr": "LA",
+      "away_name": "Rams",
+      "home_elo": 1668.6,
+      "away_elo": 1597.1,
+      "home_win_prob": 62.4,
+      "away_win_prob": 37.6,
+      "predicted_winner_abbr": "SEA",
+      "predicted_winner_name": "Seahawks",
+      "predicted_margin_home": 3.78,
+      "projected_score": {
+        "home": 21.1,
+        "away": 17.4
+      },
+      "margin_tiebreaker": {
+        "prob_over_6": 60.5,
+        "prob_6_or_less": 39.5,
+        "recommendation": "MAS_DE_6"
+      },
+      "confidence": "VENTAJA",
+      "upset_alert": false,
+      "vegas_spread_home": 3.5,
+      "factors": [
+        {
+          "label": "Ataque Aéreo (EPA)",
+          "points": 0.26
+        },
+        {
+          "label": "Ataque Terrestre (EPA)",
+          "points": -0.35
+        },
+        {
+          "label": "Defensiva Total (EPA)",
+          "points": 0.66
+        },
+        {
+          "label": "Fuerza Elo y Consistencia",
+          "points": -0.52
+        },
+        {
+          "label": "Localía y Descanso",
+          "points": 2.38
+        },
+        {
+          "label": "Mercado Vegas",
+          "points": 2.18
+        }
+      ]
+    },
+    {
+      "game_id": "2026_16_CIN_IND",
+      "gameday": "2026-12-26",
+      "gametime": "16:30",
+      "status": "FINAL",
+      "home_abbr": "IND",
+      "home_name": "Colts",
+      "away_abbr": "CIN",
+      "away_name": "Bengals",
+      "home_elo": 1387.0,
+      "away_elo": 1550.5,
+      "home_win_prob": 21.1,
+      "away_win_prob": 78.9,
+      "predicted_winner_abbr": "CIN",
+      "predicted_winner_name": "Bengals",
+      "predicted_margin_home": -9.43,
+      "projected_score": {
+        "home": 22.0,
+        "away": 31.5
+      },
+      "margin_tiebreaker": {
+        "prob_over_6": 69.5,
+        "prob_6_or_less": 30.5,
+        "recommendation": "MAS_DE_6"
+      },
+      "confidence": "SEGURO",
+      "upset_alert": false,
+      "vegas_spread_home": -9.5,
+      "factors": [
+        {
+          "label": "Ataque Aéreo (EPA)",
+          "points": -0.21
+        },
+        {
+          "label": "Ataque Terrestre (EPA)",
+          "points": 0.23
+        },
+        {
+          "label": "Defensiva Total (EPA)",
+          "points": 0.91
+        },
+        {
+          "label": "Fuerza Elo y Consistencia",
+          "points": 0.85
+        },
+        {
+          "label": "Localía y Descanso",
+          "points": 2.1
+        },
+        {
+          "label": "Mercado Vegas",
+          "points": -12.46
+        }
+      ]
+    },
+    {
+      "game_id": "2026_16_WAS_MIN",
+      "gameday": "2026-12-26",
+      "gametime": "20:00",
+      "status": "FINAL",
+      "home_abbr": "MIN",
+      "home_name": "Vikings",
+      "away_abbr": "WAS",
+      "away_name": "Commanders",
+      "home_elo": 1610.3,
+      "away_elo": 1449.5,
+      "home_win_prob": 71.2,
+      "away_win_prob": 28.8,
+      "predicted_winner_abbr": "MIN",
+      "predicted_winner_name": "Vikings",
+      "predicted_margin_home": 6.79,
+      "projected_score": {
+        "home": 24.1,
+        "away": 17.4
+      },
+      "margin_tiebreaker": {
+        "prob_over_6": 64.2,
+        "prob_6_or_less": 35.8,
+        "recommendation": "MAS_DE_6"
+      },
+      "confidence": "SEGURO",
+      "upset_alert": false,
+      "vegas_spread_home": 7.0,
+      "factors": [
+        {
+          "label": "Ataque Aéreo (EPA)",
+          "points": -0.03
+        },
+        {
+          "label": "Ataque Terrestre (EPA)",
+          "points": -0.28
+        },
+        {
+          "label": "Defensiva Total (EPA)",
+          "points": -0.41
+        },
+        {
+          "label": "Fuerza Elo y Consistencia",
+          "points": -0.57
+        },
+        {
+          "label": "Localía y Descanso",
+          "points": 2.1
+        },
+        {
+          "label": "Mercado Vegas",
+          "points": 6.12
+        }
+      ]
+    },
+    {
+      "game_id": "2026_16_TB_ATL",
+      "gameday": "2026-12-27",
+      "gametime": "13:00",
+      "status": "FINAL",
+      "home_abbr": "ATL",
+      "home_name": "Falcons",
+      "away_abbr": "TB",
+      "away_name": "Buccaneers",
+      "home_elo": 1384.5,
+      "away_elo": 1420.4,
+      "home_win_prob": 38.5,
+      "away_win_prob": 61.5,
+      "predicted_winner_abbr": "TB",
+      "predicted_winner_name": "Buccaneers",
+      "predicted_margin_home": -3.52,
+      "projected_score": {
+        "home": 18.5,
+        "away": 22.0
+      },
+      "margin_tiebreaker": {
+        "prob_over_6": 59.9,
+        "prob_6_or_less": 40.1,
+        "recommendation": "MAS_DE_6"
+      },
+      "confidence": "VENTAJA",
+      "upset_alert": false,
+      "vegas_spread_home": -3.0,
+      "factors": [
+        {
+          "label": "Ataque Aéreo (EPA)",
+          "points": 0.06
+        },
+        {
+          "label": "Ataque Terrestre (EPA)",
+          "points": -0.76
+        },
+        {
+          "label": "Defensiva Total (EPA)",
+          "points": 1.05
+        },
+        {
+          "label": "Fuerza Elo y Consistencia",
+          "points": 0.69
+        },
+        {
+          "label": "Localía y Descanso",
+          "points": 2.1
+        },
+        {
+          "label": "Mercado Vegas",
+          "points": -5.14
+        }
+      ]
+    },
+    {
+      "game_id": "2026_16_CLE_BAL",
+      "gameday": "2026-12-27",
+      "gametime": "13:00",
+      "status": "FINAL",
+      "home_abbr": "BAL",
+      "home_name": "Ravens",
+      "away_abbr": "CLE",
+      "away_name": "Browns",
+      "home_elo": 1426.7,
+      "away_elo": 1472.2,
+      "home_win_prob": 62.9,
+      "away_win_prob": 37.1,
+      "predicted_winner_abbr": "BAL",
+      "predicted_winner_name": "Ravens",
+      "predicted_margin_home": 4.08,
+      "projected_score": {
+        "home": 23.3,
+        "away": 19.2
+      },
+      "margin_tiebreaker": {
+        "prob_over_6": 60.5,
+        "prob_6_or_less": 39.5,
+        "recommendation": "MAS_DE_6"
+      },
+      "confidence": "VENTAJA",
+      "upset_alert": false,
+      "vegas_spread_home": 3.0,
+      "factors": [
+        {
+          "label": "Ataque Aéreo (EPA)",
+          "points": -0.14
+        },
+        {
+          "label": "Ataque Terrestre (EPA)",
+          "points": -0.08
+        },
+        {
+          "label": "Defensiva Total (EPA)",
+          "points": -0.02
+        },
+        {
+          "label": "Fuerza Elo y Consistencia",
+          "points": 0.64
+        },
+        {
+          "label": "Localía y Descanso",
+          "points": 2.1
+        },
+        {
+          "label": "Mercado Vegas",
+          "points": 1.62
+        }
+      ]
+    },
+    {
+      "game_id": "2026_16_LAC_MIA",
+      "gameday": "2026-12-27",
+      "gametime": "13:00",
+      "status": "FINAL",
+      "home_abbr": "MIA",
+      "home_name": "Dolphins",
+      "away_abbr": "LAC",
+      "away_name": "Chargers",
+      "home_elo": 1297.5,
+      "away_elo": 1374.1,
+      "home_win_prob": 29.3,
+      "away_win_prob": 70.7,
+      "predicted_winner_abbr": "LAC",
+      "predicted_winner_name": "Chargers",
+      "predicted_margin_home": -6.7,
+      "projected_score": {
+        "home": 17.9,
+        "away": 24.6
+      },
+      "margin_tiebreaker": {
+        "prob_over_6": 63.2,
+        "prob_6_or_less": 36.8,
+        "recommendation": "MAS_DE_6"
+      },
+      "confidence": "SEGURO",
+      "upset_alert": false,
+      "vegas_spread_home": -4.5,
+      "factors": [
+        {
+          "label": "Ataque Aéreo (EPA)",
+          "points": -0.1
+        },
+        {
+          "label": "Ataque Terrestre (EPA)",
+          "points": -0.1
+        },
+        {
+          "label": "Defensiva Total (EPA)",
+          "points": -0.37
+        },
+        {
+          "label": "Fuerza Elo y Consistencia",
+          "points": 0.91
+        },
+        {
+          "label": "Localía y Descanso",
+          "points": 1.26
+        },
+        {
+          "label": "Mercado Vegas",
+          "points": -6.83
+        }
+      ]
+    },
+    {
+      "game_id": "2026_16_ARI_NO",
+      "gameday": "2026-12-27",
+      "gametime": "13:00",
+      "status": "FINAL",
+      "home_abbr": "NO",
+      "home_name": "Saints",
+      "away_abbr": "ARI",
+      "away_name": "Cardinals",
+      "home_elo": 1386.9,
+      "away_elo": 1311.9,
+      "home_win_prob": 77.4,
+      "away_win_prob": 22.6,
+      "predicted_winner_abbr": "NO",
+      "predicted_winner_name": "Saints",
+      "predicted_margin_home": 8.75,
+      "projected_score": {
+        "home": 26.6,
+        "away": 17.9
+      },
+      "margin_tiebreaker": {
+        "prob_over_6": 68.0,
+        "prob_6_or_less": 32.0,
+        "recommendation": "MAS_DE_6"
+      },
+      "confidence": "SEGURO",
+      "upset_alert": false,
+      "vegas_spread_home": 7.5,
+      "factors": [
+        {
+          "label": "Ataque Aéreo (EPA)",
+          "points": 0.11
+        },
+        {
+          "label": "Ataque Terrestre (EPA)",
+          "points": 0.6
+        },
+        {
+          "label": "Defensiva Total (EPA)",
+          "points": -0.6
+        },
+        {
+          "label": "Fuerza Elo y Consistencia",
+          "points": -0.01
+        },
+        {
+          "label": "Localía y Descanso",
+          "points": 2.1
+        },
+        {
+          "label": "Mercado Vegas",
+          "points": 6.68
+        }
+      ]
+    },
+    {
+      "game_id": "2026_16_NE_NYJ",
+      "gameday": "2026-12-27",
+      "gametime": "13:00",
+      "status": "FINAL",
+      "home_abbr": "NYJ",
+      "home_name": "Jets",
+      "away_abbr": "NE",
+      "away_name": "Patriots",
+      "home_elo": 1400.0,
+      "away_elo": 1581.8,
+      "home_win_prob": 64.0,
+      "away_win_prob": 36.0,
+      "predicted_winner_abbr": "NYJ",
+      "predicted_winner_name": "Jets",
+      "predicted_margin_home": 4.35,
+      "projected_score": {
+        "home": 22.9,
+        "away": 18.6
+      },
+      "margin_tiebreaker": {
+        "prob_over_6": 61.7,
+        "prob_6_or_less": 38.3,
+        "recommendation": "MAS_DE_6"
+      },
+      "confidence": "VENTAJA",
+      "upset_alert": false,
+      "vegas_spread_home": 2.5,
+      "factors": [
+        {
+          "label": "Ataque Aéreo (EPA)",
+          "points": 0.09
+        },
+        {
+          "label": "Ataque Terrestre (EPA)",
+          "points": -0.02
+        },
+        {
+          "label": "Defensiva Total (EPA)",
+          "points": 0.62
+        },
+        {
+          "label": "Fuerza Elo y Consistencia",
+          "points": 0.35
+        },
+        {
+          "label": "Localía y Descanso",
+          "points": 2.38
+        },
+        {
+          "label": "Mercado Vegas",
+          "points": 1.05
+        }
+      ]
+    },
+    {
+      "game_id": "2026_16_CAR_PIT",
+      "gameday": "2026-12-27",
+      "gametime": "13:00",
+      "status": "FINAL",
+      "home_abbr": "PIT",
+      "home_name": "Steelers",
+      "away_abbr": "CAR",
+      "away_name": "Panthers",
+      "home_elo": 1556.7,
+      "away_elo": 1525.4,
+      "home_win_prob": 36.8,
+      "away_win_prob": 63.2,
+      "predicted_winner_abbr": "CAR",
+      "predicted_winner_name": "Panthers",
+      "predicted_margin_home": -4.25,
+      "projected_score": {
+        "home": 19.1,
+        "away": 23.4
+      },
+      "margin_tiebreaker": {
+        "prob_over_6": 60.6,
+        "prob_6_or_less": 39.4,
+        "recommendation": "MAS_DE_6"
+      },
+      "confidence": "VENTAJA",
+      "upset_alert": false,
+      "vegas_spread_home": -3.0,
+      "factors": [
+        {
+          "label": "Ataque Aéreo (EPA)",
+          "points": -0.34
+        },
+        {
+          "label": "Ataque Terrestre (EPA)",
+          "points": -1.35
+        },
+        {
+          "label": "Defensiva Total (EPA)",
+          "points": 1.3
+        },
+        {
+          "label": "Fuerza Elo y Consistencia",
+          "points": 0.13
+        },
+        {
+          "label": "Localía y Descanso",
+          "points": 2.1
+        },
+        {
+          "label": "Mercado Vegas",
+          "points": -5.14
+        }
+      ]
+    },
+    {
+      "game_id": "2026_16_TEN_LV",
+      "gameday": "2026-12-27",
+      "gametime": "16:05",
+      "status": "PROGRAMADO",
+      "home_abbr": "LV",
+      "home_name": "Raiders",
+      "away_abbr": "TEN",
+      "away_name": "Titans",
+      "home_elo": 1358.0,
+      "away_elo": 1327.5,
+      "home_win_prob": 57.0,
+      "away_win_prob": 43.0,
+      "predicted_winner_abbr": "LV",
+      "predicted_winner_name": "Raiders",
+      "predicted_margin_home": 2.0,
+      "projected_score": {
+        "home": 27.3,
+        "away": 25.2
+      },
+      "margin_tiebreaker": {
+        "prob_over_6": 59.5,
+        "prob_6_or_less": 40.5,
+        "recommendation": "MAS_DE_6"
+      },
+      "confidence": "VOLADO",
+      "upset_alert": false,
+      "vegas_spread_home": 2.5,
+      "factors": [
+        {
+          "label": "Ataque Aéreo (EPA)",
+          "points": -0.07
+        },
+        {
+          "label": "Ataque Terrestre (EPA)",
+          "points": -0.45
+        },
+        {
+          "label": "Defensiva Total (EPA)",
+          "points": -0.04
+        },
+        {
+          "label": "Fuerza Elo y Consistencia",
+          "points": 0.83
+        },
+        {
+          "label": "Localía y Descanso",
+          "points": 2.1
+        },
+        {
+          "label": "Mercado Vegas",
+          "points": 1.05
+        }
+      ]
+    },
+    {
+      "game_id": "2026_16_SF_KC",
+      "gameday": "2026-12-27",
+      "gametime": "16:25",
+      "status": "PROGRAMADO",
+      "home_abbr": "KC",
+      "home_name": "Chiefs",
+      "away_abbr": "SF",
+      "away_name": "49ers",
+      "home_elo": 1573.5,
+      "away_elo": 1718.6,
+      "home_win_prob": 43.4,
+      "away_win_prob": 56.6,
+      "predicted_winner_abbr": "SF",
+      "predicted_winner_name": "49ers",
+      "predicted_margin_home": -1.99,
+      "projected_score": {
+        "home": 22.8,
+        "away": 24.7
+      },
+      "margin_tiebreaker": {
+        "prob_over_6": 59.8,
+        "prob_6_or_less": 40.2,
+        "recommendation": "MAS_DE_6"
+      },
+      "confidence": "VOLADO",
+      "upset_alert": false,
+      "vegas_spread_home": -1.5,
+      "factors": [
+        {
+          "label": "Ataque Aéreo (EPA)",
+          "points": -0.3
+        },
+        {
+          "label": "Ataque Terrestre (EPA)",
+          "points": 0.04
+        },
+        {
+          "label": "Defensiva Total (EPA)",
+          "points": -0.18
+        },
+        {
+          "label": "Fuerza Elo y Consistencia",
+          "points": 0.55
+        },
+        {
+          "label": "Localía y Descanso",
+          "points": 0.98
+        },
+        {
+          "label": "Mercado Vegas",
+          "points": -3.45
+        }
+      ]
+    },
+    {
+      "game_id": "2026_16_JAX_DAL",
+      "gameday": "2026-12-27",
+      "gametime": "20:20",
+      "status": "PROGRAMADO",
+      "home_abbr": "DAL",
+      "home_name": "Cowboys",
+      "away_abbr": "JAX",
+      "away_name": "Jaguars",
+      "home_elo": 1431.1,
+      "away_elo": 1639.8,
+      "home_win_prob": 35.5,
+      "away_win_prob": 64.5,
+      "predicted_winner_abbr": "JAX",
+      "predicted_winner_name": "Jaguars",
+      "predicted_margin_home": -4.36,
+      "projected_score": {
+        "home": 26.1,
+        "away": 30.4
+      },
+      "margin_tiebreaker": {
+        "prob_over_6": 61.9,
+        "prob_6_or_less": 38.1,
+        "recommendation": "MAS_DE_6"
+      },
+      "confidence": "VENTAJA",
+      "upset_alert": false,
+      "vegas_spread_home": -3.0,
+      "factors": [
+        {
+          "label": "Ataque Aéreo (EPA)",
+          "points": 0.22
+        },
+        {
+          "label": "Ataque Terrestre (EPA)",
+          "points": 0.5
+        },
+        {
+          "label": "Defensiva Total (EPA)",
+          "points": -2.24
+        },
+        {
+          "label": "Fuerza Elo y Consistencia",
+          "points": 0.79
+        },
+        {
+          "label": "Localía y Descanso",
+          "points": 2.1
+        },
+        {
+          "label": "Mercado Vegas",
+          "points": -5.14
+        }
+      ]
+    },
+    {
+      "game_id": "2026_16_NYG_DET",
+      "gameday": "2026-12-28",
+      "gametime": "20:15",
+      "status": "PROGRAMADO",
+      "home_abbr": "DET",
+      "home_name": "Lions",
+      "away_abbr": "NYG",
+      "away_name": "Giants",
+      "home_elo": 1640.6,
+      "away_elo": 1492.1,
+      "home_win_prob": 71.7,
+      "away_win_prob": 28.3,
+      "predicted_winner_abbr": "DET",
+      "predicted_winner_name": "Lions",
+      "predicted_margin_home": 6.71,
+      "projected_score": {
+        "home": 28.6,
+        "away": 21.9
+      },
+      "margin_tiebreaker": {
+        "prob_over_6": 64.5,
+        "prob_6_or_less": 35.5,
+        "recommendation": "MAS_DE_6"
+      },
+      "confidence": "SEGURO",
+      "upset_alert": false,
+      "vegas_spread_home": 6.0,
+      "factors": [
+        {
+          "label": "Ataque Aéreo (EPA)",
+          "points": 0.05
+        },
+        {
+          "label": "Ataque Terrestre (EPA)",
+          "points": 0.06
+        },
+        {
+          "label": "Defensiva Total (EPA)",
+          "points": -0.3
+        },
+        {
+          "label": "Fuerza Elo y Consistencia",
+          "points": -0.47
+        },
+        {
+          "label": "Localía y Descanso",
+          "points": 2.1
+        },
+        {
+          "label": "Mercado Vegas",
+          "points": 4.99
+        }
+      ]
+    }
+  ]
+}
