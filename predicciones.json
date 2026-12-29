@@ -1,16 +1,16 @@
 {
-  "updated_at": "2026-12-29T04:27:25.430708+00:00",
+  "updated_at": "2026-12-29T04:40:11.798467+00:00",
   "season": 2026,
-  "week": 16,
+  "week": 17,
   "simulations_per_game": 10000,
   "model_metrics": {
     "validation_accuracy_pct": 67.6,
-    "validation_mae_pts": 9.04,
+    "validation_mae_pts": 8.96,
     "residual_sigma": 12.0,
-    "training_games": 1094,
-    "brier_score_before": 0.21067,
-    "brier_score_after": 0.20792,
-    "calibration_method": "platt_sigmoid",
+    "training_games": 1095,
+    "brier_score_before": 0.2082,
+    "brier_score_after": 0.2057,
+    "calibration_method": "normal_sigma",
     "qb_elo_in_ensemble": true,
     "margin_6_acc_normal_pct": 57.5,
     "margin_6_acc_empirical_pct": 57.5
@@ -18,13 +18,13 @@
   "season_record": {
     "season": 2026,
     "season_correct": 162,
-    "season_total": 239,
-    "season_accuracy_pct": 67.8,
-    "season_correct_margin_6": 140,
-    "last_completed_week": 15,
-    "last_week_correct": 9,
+    "season_total": 240,
+    "season_accuracy_pct": 67.5,
+    "season_correct_margin_6": 142,
+    "last_completed_week": 16,
+    "last_week_correct": 14,
     "last_week_total": 16,
-    "last_week_accuracy_pct": 56.2
+    "last_week_accuracy_pct": 87.5
   },
   "season_history": [
     {
@@ -33,7 +33,7 @@
       "correct_winners": 12,
       "accuracy_pct": 75.0,
       "correct_margin_6": 11,
-      "mae_pts": 11.1
+      "mae_pts": 11.03
     },
     {
       "week": 2,
@@ -41,7 +41,7 @@
       "correct_winners": 10,
       "accuracy_pct": 62.5,
       "correct_margin_6": 11,
-      "mae_pts": 12.36
+      "mae_pts": 12.4
     },
     {
       "week": 3,
@@ -49,7 +49,7 @@
       "correct_winners": 9,
       "accuracy_pct": 56.2,
       "correct_margin_6": 8,
-      "mae_pts": 8.56
+      "mae_pts": 8.61
     },
     {
       "week": 4,
@@ -57,31 +57,31 @@
       "correct_winners": 9,
       "accuracy_pct": 56.2,
       "correct_margin_6": 6,
-      "mae_pts": 7.71
+      "mae_pts": 7.75
     },
     {
       "week": 5,
       "games_played": 15,
-      "correct_winners": 10,
-      "accuracy_pct": 66.7,
+      "correct_winners": 9,
+      "accuracy_pct": 60.0,
       "correct_margin_6": 9,
-      "mae_pts": 10.65
+      "mae_pts": 10.78
     },
     {
       "week": 6,
       "games_played": 14,
-      "correct_winners": 9,
-      "accuracy_pct": 64.3,
+      "correct_winners": 8,
+      "accuracy_pct": 57.1,
       "correct_margin_6": 7,
-      "mae_pts": 6.87
+      "mae_pts": 6.73
     },
     {
       "week": 7,
       "games_played": 14,
       "correct_winners": 10,
       "accuracy_pct": 71.4,
-      "correct_margin_6": 7,
-      "mae_pts": 10.49
+      "correct_margin_6": 8,
+      "mae_pts": 10.25
     },
     {
       "week": 8,
@@ -89,7 +89,7 @@
       "correct_winners": 11,
       "accuracy_pct": 78.6,
       "correct_margin_6": 9,
-      "mae_pts": 10.43
+      "mae_pts": 10.3
     },
     {
       "week": 9,
@@ -97,15 +97,15 @@
       "correct_winners": 14,
       "accuracy_pct": 93.3,
       "correct_margin_6": 11,
-      "mae_pts": 8.98
+      "mae_pts": 9.04
     },
     {
       "week": 10,
       "games_played": 14,
-      "correct_winners": 9,
-      "accuracy_pct": 64.3,
+      "correct_winners": 10,
+      "accuracy_pct": 71.4,
       "correct_margin_6": 8,
-      "mae_pts": 10.97
+      "mae_pts": 10.71
     },
     {
       "week": 11,
@@ -113,7 +113,7 @@
       "correct_winners": 9,
       "accuracy_pct": 69.2,
       "correct_margin_6": 8,
-      "mae_pts": 7.21
+      "mae_pts": 7.03
     },
     {
       "week": 12,
@@ -121,7 +121,7 @@
       "correct_winners": 10,
       "accuracy_pct": 62.5,
       "correct_margin_6": 9,
-      "mae_pts": 8.19
+      "mae_pts": 8.17
     },
     {
       "week": 13,
@@ -129,7 +129,7 @@
       "correct_winners": 8,
       "accuracy_pct": 57.1,
       "correct_margin_6": 11,
-      "mae_pts": 9.54
+      "mae_pts": 9.55
     },
     {
       "week": 14,
@@ -137,7 +137,7 @@
       "correct_winners": 10,
       "accuracy_pct": 66.7,
       "correct_margin_6": 9,
-      "mae_pts": 10.15
+      "mae_pts": 10.24
     },
     {
       "week": 15,
@@ -145,1447 +145,92 @@
       "correct_winners": 9,
       "accuracy_pct": 56.2,
       "correct_margin_6": 8,
-      "mae_pts": 8.34
+      "mae_pts": 8.37
     },
     {
       "week": 16,
-      "games_played": 15,
-      "correct_winners": 13,
-      "accuracy_pct": 86.7,
-      "correct_margin_6": 8,
-      "mae_pts": 8.19
+      "games_played": 16,
+      "correct_winners": 14,
+      "accuracy_pct": 87.5,
+      "correct_margin_6": 9,
+      "mae_pts": 7.88
     }
   ],
   "games": [
     {
-      "game_id": "2026_16_HOU_PHI",
-      "gameday": "2026-12-24",
+      "game_id": "2026_17_BAL_CIN",
+      "gameday": "2026-12-31",
       "gametime": "20:15",
-      "status": "FINAL",
-      "home_abbr": "PHI",
-      "home_name": "Eagles",
-      "away_abbr": "HOU",
-      "away_name": "Texans",
-      "home_elo": 1361.2,
-      "away_elo": 1502.8,
-      "home_qb": "Tanner McKee",
-      "away_qb": "C.J. Stroud",
-      "home_qb_elo": 79.4,
-      "away_qb_elo": 174.8,
-      "qb_elo_diff": -95.4,
-      "home_win_prob": 29.6,
-      "away_win_prob": 70.4,
-      "nfelo_home_prob": 30.8,
-      "consensus": "UNANIME",
-      "consensus_picks": {
-        "model": "AWAY",
-        "vegas": "AWAY",
-        "nfelo": "AWAY"
-      },
-      "predicted_winner_abbr": "HOU",
-      "predicted_winner_name": "Texans",
-      "predicted_margin_home": -6.51,
-      "projected_score": {
-        "home": 14,
-        "away": 21
-      },
-      "projected_diff": 7,
-      "margin_tiebreaker": {
-        "prob_over_6": 63.3,
-        "prob_6_or_less": 36.7,
-        "recommendation": "MAS_DE_6"
-      },
-      "actual_score": {
-        "home": 13,
-        "away": 17
-      },
-      "actual_margin_home": -4,
-      "model_hit_winner": true,
-      "model_hit_margin_6": false,
-      "confidence": "SEGURO",
-      "upset_alert": false,
-      "vegas_spread_home": -6.5,
-      "injuries": {
-        "home": [
-          {
-            "name": "Joe Milton III",
-            "position": "QB",
-            "status": "Out"
-          },
-          {
-            "name": "Darius Cooper",
-            "position": "WR",
-            "status": "Out"
-          },
-          {
-            "name": "Saquon Barkley",
-            "position": "RB",
-            "status": "Out"
-          },
-          {
-            "name": "Will Shipley",
-            "position": "RB",
-            "status": "Out"
-          },
-          {
-            "name": "Riq Woolen",
-            "position": "CB",
-            "status": "Out"
-          }
-        ],
-        "away": [
-          {
-            "name": "Marlin Klein",
-            "position": "TE",
-            "status": "Out"
-          },
-          {
-            "name": "Ed Ingram",
-            "position": "G",
-            "status": "Out"
-          },
-          {
-            "name": "Henry To'oTo'o",
-            "position": "LB",
-            "status": "Out"
-          },
-          {
-            "name": "Tank Dell",
-            "position": "WR",
-            "status": "Questionable"
-          }
-        ]
-      },
-      "weather": {
-        "roof": "outdoors",
-        "summary": "Abierto (sin datos)",
-        "temp_c": null,
-        "wind_kmh": null,
-        "precip_prob_pct": null,
-        "weather_impact": "BAJO"
-      },
-      "weather_impact": "BAJO",
-      "factors": [
-        {
-          "label": "Ataque Aéreo (EPA)",
-          "points": 0.05
-        },
-        {
-          "label": "Ataque Terrestre (EPA)",
-          "points": 0.5
-        },
-        {
-          "label": "Defensiva Total (EPA)",
-          "points": -0.77
-        },
-        {
-          "label": "Fuerza Elo y Consistencia",
-          "points": 0.6
-        },
-        {
-          "label": "Localía y Descanso",
-          "points": 2.4
-        },
-        {
-          "label": "Mercado Vegas",
-          "points": -7.9
-        },
-        {
-          "label": "Ventaja QB Elo",
-          "points": -1.79
-        }
-      ]
-    },
-    {
-      "game_id": "2026_16_GB_CHI",
-      "gameday": "2026-12-25",
-      "gametime": "13:00",
-      "status": "FINAL",
-      "home_abbr": "CHI",
-      "home_name": "Bears",
-      "away_abbr": "GB",
-      "away_name": "Packers",
-      "home_elo": 1662.5,
-      "away_elo": 1543.6,
-      "home_qb": "Caleb Williams",
-      "away_qb": "Jordan Love",
-      "home_qb_elo": 201.0,
-      "away_qb_elo": 217.0,
-      "qb_elo_diff": -16.0,
-      "home_win_prob": 60.1,
-      "away_win_prob": 39.9,
-      "nfelo_home_prob": 63.1,
+      "status": "PROGRAMADO",
+      "home_abbr": "CIN",
+      "home_name": "Bengals",
+      "away_abbr": "BAL",
+      "away_name": "Ravens",
+      "home_elo": 1569.5,
+      "away_elo": 1440.5,
+      "home_qb": null,
+      "away_qb": null,
+      "home_qb_elo": null,
+      "away_qb_elo": null,
+      "qb_elo_diff": null,
+      "home_win_prob": 68.5,
+      "away_win_prob": 31.5,
+      "nfelo_home_prob": null,
       "consensus": "UNANIME",
       "consensus_picks": {
         "model": "HOME",
         "vegas": "HOME",
-        "nfelo": "HOME"
-      },
-      "predicted_winner_abbr": "CHI",
-      "predicted_winner_name": "Bears",
-      "predicted_margin_home": 5.13,
-      "projected_score": {
-        "home": 27,
-        "away": 21
-      },
-      "projected_diff": 6,
-      "margin_tiebreaker": {
-        "prob_over_6": 59.2,
-        "prob_6_or_less": 40.8,
-        "recommendation": "MAS_DE_6"
-      },
-      "actual_score": {
-        "home": 21,
-        "away": 19
-      },
-      "actual_margin_home": 2,
-      "model_hit_winner": true,
-      "model_hit_margin_6": false,
-      "confidence": "VENTAJA",
-      "upset_alert": false,
-      "vegas_spread_home": 3.5,
-      "injuries": {
-        "home": [
-          {
-            "name": "Clark Phillips III",
-            "position": "CB",
-            "status": "Out"
-          },
-          {
-            "name": "Kyler Gordon",
-            "position": "CB",
-            "status": "Out"
-          },
-          {
-            "name": "Buddy Johnson",
-            "position": "LB",
-            "status": "Out"
-          },
-          {
-            "name": "Zavier Scott",
-            "position": "RB",
-            "status": "Questionable"
-          }
-        ],
-        "away": [
-          {
-            "name": "Brandon Cisse",
-            "position": "CB",
-            "status": "Out"
-          },
-          {
-            "name": "Kamal Hadden",
-            "position": "CB",
-            "status": "Out"
-          },
-          {
-            "name": "Collin Oliver",
-            "position": "LB",
-            "status": "Out"
-          }
-        ]
-      },
-      "weather": {
-        "roof": "outdoors",
-        "summary": "Abierto (sin datos)",
-        "temp_c": null,
-        "wind_kmh": null,
-        "precip_prob_pct": null,
-        "weather_impact": "BAJO"
-      },
-      "weather_impact": "BAJO",
-      "factors": [
-        {
-          "label": "Ataque Aéreo (EPA)",
-          "points": 0.08
-        },
-        {
-          "label": "Ataque Terrestre (EPA)",
-          "points": 0.27
-        },
-        {
-          "label": "Defensiva Total (EPA)",
-          "points": -0.65
-        },
-        {
-          "label": "Fuerza Elo y Consistencia",
-          "points": 0.09
-        },
-        {
-          "label": "Localía y Descanso",
-          "points": 2.4
-        },
-        {
-          "label": "Mercado Vegas",
-          "points": 1.9
-        },
-        {
-          "label": "Ventaja QB Elo",
-          "points": -0.28
-        }
-      ]
-    },
-    {
-      "game_id": "2026_16_BUF_DEN",
-      "gameday": "2026-12-25",
-      "gametime": "16:30",
-      "status": "FINAL",
-      "home_abbr": "DEN",
-      "home_name": "Broncos",
-      "away_abbr": "BUF",
-      "away_name": "Bills",
-      "home_elo": 1626.4,
-      "away_elo": 1721.1,
-      "home_qb": "Bo Nix",
-      "away_qb": "Josh Allen",
-      "home_qb_elo": 167.2,
-      "away_qb_elo": 245.6,
-      "qb_elo_diff": -78.4,
-      "home_win_prob": 35.2,
-      "away_win_prob": 64.8,
-      "nfelo_home_prob": 38.7,
-      "consensus": "UNANIME",
-      "consensus_picks": {
-        "model": "AWAY",
-        "vegas": "AWAY",
-        "nfelo": "AWAY"
-      },
-      "predicted_winner_abbr": "BUF",
-      "predicted_winner_name": "Bills",
-      "predicted_margin_home": -4.16,
-      "projected_score": {
-        "home": 24,
-        "away": 28
-      },
-      "projected_diff": 4,
-      "margin_tiebreaker": {
-        "prob_over_6": 61.3,
-        "prob_6_or_less": 38.7,
-        "recommendation": "MAS_DE_6"
-      },
-      "actual_score": {
-        "home": 20,
-        "away": 24
-      },
-      "actual_margin_home": -4,
-      "model_hit_winner": true,
-      "model_hit_margin_6": false,
-      "confidence": "VENTAJA",
-      "upset_alert": false,
-      "vegas_spread_home": -3.0,
-      "injuries": {
-        "home": [
-          {
-            "name": "Alex Singleton",
-            "position": "LB",
-            "status": "Out"
-          },
-          {
-            "name": "Jonathon Cooper",
-            "position": "LB",
-            "status": "Out"
-          },
-          {
-            "name": "Mike McGlinchey",
-            "position": "T",
-            "status": "Questionable"
-          }
-        ],
-        "away": [
-          {
-            "name": "Keleki Latu",
-            "position": "TE",
-            "status": "Out"
-          },
-          {
-            "name": "Landon Jackson",
-            "position": "DE",
-            "status": "Out"
-          },
-          {
-            "name": "Zane Durant",
-            "position": "DE",
-            "status": "Out"
-          },
-          {
-            "name": "Greg Rousseau",
-            "position": "LB",
-            "status": "Questionable"
-          }
-        ]
-      },
-      "weather": {
-        "roof": "outdoors",
-        "summary": "Abierto (sin datos)",
-        "temp_c": null,
-        "wind_kmh": null,
-        "precip_prob_pct": null,
-        "weather_impact": "BAJO"
-      },
-      "weather_impact": "BAJO",
-      "factors": [
-        {
-          "label": "Ataque Aéreo (EPA)",
-          "points": 0.07
-        },
-        {
-          "label": "Ataque Terrestre (EPA)",
-          "points": -0.37
-        },
-        {
-          "label": "Defensiva Total (EPA)",
-          "points": 1.02
-        },
-        {
-          "label": "Fuerza Elo y Consistencia",
-          "points": -0.32
-        },
-        {
-          "label": "Localía y Descanso",
-          "points": 1.82
-        },
-        {
-          "label": "Mercado Vegas",
-          "points": -4.47
-        },
-        {
-          "label": "Ventaja QB Elo",
-          "points": -1.47
-        }
-      ]
-    },
-    {
-      "game_id": "2026_16_LA_SEA",
-      "gameday": "2026-12-25",
-      "gametime": "20:15",
-      "status": "FINAL",
-      "home_abbr": "SEA",
-      "home_name": "Seahawks",
-      "away_abbr": "LA",
-      "away_name": "Rams",
-      "home_elo": 1668.6,
-      "away_elo": 1597.1,
-      "home_qb": "Sam Darnold",
-      "away_qb": "Matthew Stafford",
-      "home_qb_elo": 131.7,
-      "away_qb_elo": 154.9,
-      "qb_elo_diff": -23.2,
-      "home_win_prob": 55.2,
-      "away_win_prob": 44.8,
-      "nfelo_home_prob": 63.1,
-      "consensus": "UNANIME",
-      "consensus_picks": {
-        "model": "HOME",
-        "vegas": "HOME",
-        "nfelo": "HOME"
-      },
-      "predicted_winner_abbr": "SEA",
-      "predicted_winner_name": "Seahawks",
-      "predicted_margin_home": 3.28,
-      "projected_score": {
-        "home": 20,
-        "away": 17
-      },
-      "projected_diff": 3,
-      "margin_tiebreaker": {
-        "prob_over_6": 53.7,
-        "prob_6_or_less": 46.3,
-        "recommendation": "MAS_DE_6"
-      },
-      "actual_score": {
-        "home": 20,
-        "away": 13
-      },
-      "actual_margin_home": 7,
-      "model_hit_winner": true,
-      "model_hit_margin_6": true,
-      "confidence": "VOLADO",
-      "upset_alert": false,
-      "vegas_spread_home": 3.5,
-      "injuries": {
-        "home": [
-          {
-            "name": "Zach Charbonnet",
-            "position": "RB",
-            "status": "Out"
-          },
-          {
-            "name": "Josh Jobe",
-            "position": "CB",
-            "status": "Out"
-          },
-          {
-            "name": "Julian Neal",
-            "position": "CB",
-            "status": "Out"
-          },
-          {
-            "name": "Irvin Charles",
-            "position": "WR",
-            "status": "Questionable"
-          }
-        ],
-        "away": [
-          {
-            "name": "Davante Adams",
-            "position": "WR",
-            "status": "Out"
-          },
-          {
-            "name": "Omar Speights",
-            "position": "LB",
-            "status": "Out"
-          },
-          {
-            "name": "Myles Garrett",
-            "position": "LB",
-            "status": "Questionable"
-          }
-        ]
-      },
-      "weather": {
-        "roof": "outdoors",
-        "summary": "Abierto (sin datos)",
-        "temp_c": null,
-        "wind_kmh": null,
-        "precip_prob_pct": null,
-        "weather_impact": "BAJO"
-      },
-      "weather_impact": "BAJO",
-      "factors": [
-        {
-          "label": "Ataque Aéreo (EPA)",
-          "points": -0.21
-        },
-        {
-          "label": "Ataque Terrestre (EPA)",
-          "points": -0.31
-        },
-        {
-          "label": "Defensiva Total (EPA)",
-          "points": 0.82
-        },
-        {
-          "label": "Fuerza Elo y Consistencia",
-          "points": -0.53
-        },
-        {
-          "label": "Localía y Descanso",
-          "points": 2.4
-        },
-        {
-          "label": "Mercado Vegas",
-          "points": 1.9
-        },
-        {
-          "label": "Ventaja QB Elo",
-          "points": -0.42
-        }
-      ]
-    },
-    {
-      "game_id": "2026_16_CIN_IND",
-      "gameday": "2026-12-26",
-      "gametime": "16:30",
-      "status": "FINAL",
-      "home_abbr": "IND",
-      "home_name": "Colts",
-      "away_abbr": "CIN",
-      "away_name": "Bengals",
-      "home_elo": 1387.0,
-      "away_elo": 1550.5,
-      "home_qb": "Anthony Richardson",
-      "away_qb": "Joe Burrow",
-      "home_qb_elo": 150.8,
-      "away_qb_elo": 242.0,
-      "qb_elo_diff": -91.2,
-      "home_win_prob": 25.7,
-      "away_win_prob": 74.3,
-      "nfelo_home_prob": 19.4,
-      "consensus": "UNANIME",
-      "consensus_picks": {
-        "model": "AWAY",
-        "vegas": "AWAY",
-        "nfelo": "AWAY"
+        "nfelo": null
       },
       "predicted_winner_abbr": "CIN",
       "predicted_winner_name": "Bengals",
-      "predicted_margin_home": -8.25,
+      "predicted_margin_home": 6.61,
       "projected_score": {
-        "home": 23,
-        "away": 31
-      },
-      "projected_diff": 8,
-      "margin_tiebreaker": {
-        "prob_over_6": 68.0,
-        "prob_6_or_less": 32.0,
-        "recommendation": "MAS_DE_6"
-      },
-      "actual_score": {
-        "home": 23,
-        "away": 41
-      },
-      "actual_margin_home": -18,
-      "model_hit_winner": true,
-      "model_hit_margin_6": true,
-      "confidence": "SEGURO",
-      "upset_alert": false,
-      "vegas_spread_home": -9.5,
-      "injuries": {
-        "home": [
-          {
-            "name": "Justin Walley",
-            "position": "CB",
-            "status": "Out"
-          }
-        ],
-        "away": [
-          {
-            "name": "Cedric Johnson",
-            "position": "DE",
-            "status": "Out"
-          },
-          {
-            "name": "Swayze Bozeman",
-            "position": "LB",
-            "status": "Out"
-          },
-          {
-            "name": "Colbie Young",
-            "position": "WR",
-            "status": "Questionable"
-          },
-          {
-            "name": "Chase Brown",
-            "position": "RB",
-            "status": "Questionable"
-          },
-          {
-            "name": "Oren Burks",
-            "position": "LB",
-            "status": "Questionable"
-          }
-        ]
-      },
-      "weather": {
-        "roof": "closed",
-        "summary": "Techado (sin impacto)",
-        "temp_c": null,
-        "wind_kmh": null,
-        "precip_prob_pct": null,
-        "weather_impact": "BAJO"
-      },
-      "weather_impact": "BAJO",
-      "factors": [
-        {
-          "label": "Ataque Aéreo (EPA)",
-          "points": 0.18
-        },
-        {
-          "label": "Ataque Terrestre (EPA)",
-          "points": 0.2
-        },
-        {
-          "label": "Defensiva Total (EPA)",
-          "points": 1.29
-        },
-        {
-          "label": "Fuerza Elo y Consistencia",
-          "points": 0.81
-        },
-        {
-          "label": "Localía y Descanso",
-          "points": 2.11
-        },
-        {
-          "label": "Mercado Vegas",
-          "points": -10.85
-        },
-        {
-          "label": "Ventaja QB Elo",
-          "points": -1.71
-        }
-      ]
-    },
-    {
-      "game_id": "2026_16_WAS_MIN",
-      "gameday": "2026-12-26",
-      "gametime": "20:00",
-      "status": "FINAL",
-      "home_abbr": "MIN",
-      "home_name": "Vikings",
-      "away_abbr": "WAS",
-      "away_name": "Commanders",
-      "home_elo": 1610.3,
-      "away_elo": 1449.5,
-      "home_qb": "Kirk Cousins",
-      "away_qb": "Jayden Daniels",
-      "home_qb_elo": 166.1,
-      "away_qb_elo": 157.1,
-      "qb_elo_diff": 9.0,
-      "home_win_prob": 63.0,
-      "away_win_prob": 37.0,
-      "nfelo_home_prob": 71.6,
-      "consensus": "UNANIME",
-      "consensus_picks": {
-        "model": "HOME",
-        "vegas": "HOME",
-        "nfelo": "HOME"
-      },
-      "predicted_winner_abbr": "MIN",
-      "predicted_winner_name": "Vikings",
-      "predicted_margin_home": 6.23,
-      "projected_score": {
-        "home": 24,
-        "away": 17
+        "home": 30,
+        "away": 23
       },
       "projected_diff": 7,
       "margin_tiebreaker": {
-        "prob_over_6": 57.9,
-        "prob_6_or_less": 42.1,
+        "prob_over_6": 62.0,
+        "prob_6_or_less": 38.0,
         "recommendation": "MAS_DE_6"
       },
-      "actual_score": {
-        "home": 10,
-        "away": 17
-      },
-      "actual_margin_home": -7,
-      "model_hit_winner": false,
-      "model_hit_margin_6": true,
+      "actual_score": null,
+      "actual_margin_home": null,
+      "model_hit_winner": null,
+      "model_hit_margin_6": null,
       "confidence": "VENTAJA",
       "upset_alert": false,
-      "vegas_spread_home": 7.0,
+      "vegas_spread_home": 8.5,
       "injuries": {
-        "home": [
-          {
-            "name": "Josh Oliver",
-            "position": "TE",
-            "status": "Out"
-          },
-          {
-            "name": "Kyle Van Noy",
-            "position": "LB",
-            "status": "Out"
-          },
-          {
-            "name": "James Pierre",
-            "position": "CB",
-            "status": "Questionable"
-          }
-        ],
-        "away": [
-          {
-            "name": "Treylon Burks",
-            "position": "WR",
-            "status": "Out"
-          },
-          {
-            "name": "Charles Omenihu",
-            "position": "DE",
-            "status": "Out"
-          },
-          {
-            "name": "Frankie Luvu",
-            "position": "LB",
-            "status": "Questionable"
-          }
-        ]
-      },
-      "weather": {
-        "roof": "dome",
-        "summary": "Techado (sin impacto)",
-        "temp_c": null,
-        "wind_kmh": null,
-        "precip_prob_pct": null,
-        "weather_impact": "BAJO"
-      },
-      "weather_impact": "BAJO",
-      "factors": [
-        {
-          "label": "Ataque Aéreo (EPA)",
-          "points": 0.02
-        },
-        {
-          "label": "Ataque Terrestre (EPA)",
-          "points": -0.24
-        },
-        {
-          "label": "Defensiva Total (EPA)",
-          "points": -0.34
-        },
-        {
-          "label": "Fuerza Elo y Consistencia",
-          "points": -0.5
-        },
-        {
-          "label": "Localía y Descanso",
-          "points": 2.11
-        },
-        {
-          "label": "Mercado Vegas",
-          "points": 5.34
-        },
-        {
-          "label": "Ventaja QB Elo",
-          "points": 0.19
-        }
-      ]
-    },
-    {
-      "game_id": "2026_16_TB_ATL",
-      "gameday": "2026-12-27",
-      "gametime": "13:00",
-      "status": "FINAL",
-      "home_abbr": "ATL",
-      "home_name": "Falcons",
-      "away_abbr": "TB",
-      "away_name": "Buccaneers",
-      "home_elo": 1384.5,
-      "away_elo": 1420.4,
-      "home_qb": "Daniel Jones",
-      "away_qb": "Baker Mayfield",
-      "home_qb_elo": 69.7,
-      "away_qb_elo": 124.9,
-      "qb_elo_diff": -55.1,
-      "home_win_prob": 35.0,
-      "away_win_prob": 65.0,
-      "nfelo_home_prob": 32.9,
-      "consensus": "UNANIME",
-      "consensus_picks": {
-        "model": "AWAY",
-        "vegas": "AWAY",
-        "nfelo": "AWAY"
-      },
-      "predicted_winner_abbr": "TB",
-      "predicted_winner_name": "Buccaneers",
-      "predicted_margin_home": -4.26,
-      "projected_score": {
-        "home": 17,
-        "away": 21
-      },
-      "projected_diff": 4,
-      "margin_tiebreaker": {
-        "prob_over_6": 57.3,
-        "prob_6_or_less": 42.7,
-        "recommendation": "MAS_DE_6"
-      },
-      "actual_score": {
-        "home": 9,
-        "away": 26
-      },
-      "actual_margin_home": -17,
-      "model_hit_winner": true,
-      "model_hit_margin_6": true,
-      "confidence": "VENTAJA",
-      "upset_alert": false,
-      "vegas_spread_home": -3.0,
-      "injuries": {
-        "home": [
-          {
-            "name": "Drake London",
-            "position": "WR",
-            "status": "Out"
-          },
-          {
-            "name": "Bijan Robinson",
-            "position": "RB",
-            "status": "Out"
-          },
-          {
-            "name": "Billy Bowman Jr.",
-            "position": "CB",
-            "status": "Out"
-          },
-          {
-            "name": "C.J. Henderson",
-            "position": "CB",
-            "status": "Questionable"
-          }
-        ],
-        "away": [
-          {
-            "name": "Bucky Irving",
-            "position": "RB",
-            "status": "Out"
-          },
-          {
-            "name": "Justin Skule",
-            "position": "T",
-            "status": "Questionable"
-          },
-          {
-            "name": "Alex Anzalone",
-            "position": "LB",
-            "status": "Questionable"
-          }
-        ]
-      },
-      "weather": {
-        "roof": "closed",
-        "summary": "Techado (sin impacto)",
-        "temp_c": null,
-        "wind_kmh": null,
-        "precip_prob_pct": null,
-        "weather_impact": "BAJO"
-      },
-      "weather_impact": "BAJO",
-      "factors": [
-        {
-          "label": "Ataque Aéreo (EPA)",
-          "points": -0.05
-        },
-        {
-          "label": "Ataque Terrestre (EPA)",
-          "points": -0.67
-        },
-        {
-          "label": "Defensiva Total (EPA)",
-          "points": 1.03
-        },
-        {
-          "label": "Fuerza Elo y Consistencia",
-          "points": 0.76
-        },
-        {
-          "label": "Localía y Descanso",
-          "points": 2.11
-        },
-        {
-          "label": "Mercado Vegas",
-          "points": -4.47
-        },
-        {
-          "label": "Ventaja QB Elo",
-          "points": -1.03
-        }
-      ]
-    },
-    {
-      "game_id": "2026_16_CLE_BAL",
-      "gameday": "2026-12-27",
-      "gametime": "13:00",
-      "status": "FINAL",
-      "home_abbr": "BAL",
-      "home_name": "Ravens",
-      "away_abbr": "CLE",
-      "away_name": "Browns",
-      "home_elo": 1426.7,
-      "away_elo": 1472.2,
-      "home_qb": "Jacoby Brissett",
-      "away_qb": "Shedeur Sanders",
-      "home_qb_elo": 137.5,
-      "away_qb_elo": 123.5,
-      "qb_elo_diff": 14.0,
-      "home_win_prob": 57.5,
-      "away_win_prob": 42.5,
-      "nfelo_home_prob": 61.3,
-      "consensus": "UNANIME",
-      "consensus_picks": {
-        "model": "HOME",
-        "vegas": "HOME",
-        "nfelo": "HOME"
-      },
-      "predicted_winner_abbr": "BAL",
-      "predicted_winner_name": "Ravens",
-      "predicted_margin_home": 4.15,
-      "projected_score": {
-        "home": 24,
-        "away": 20
-      },
-      "projected_diff": 4,
-      "margin_tiebreaker": {
-        "prob_over_6": 57.2,
-        "prob_6_or_less": 42.8,
-        "recommendation": "MAS_DE_6"
-      },
-      "actual_score": {
-        "home": 23,
-        "away": 20
-      },
-      "actual_margin_home": 3,
-      "model_hit_winner": true,
-      "model_hit_margin_6": false,
-      "confidence": "VOLADO",
-      "upset_alert": false,
-      "vegas_spread_home": 3.0,
-      "injuries": {
-        "home": [
-          {
-            "name": "Mike Green",
-            "position": "LB",
-            "status": "Out"
-          },
-          {
-            "name": "Nate Wiggins",
-            "position": "CB",
-            "status": "Doubtful"
-          },
-          {
-            "name": "Bilhal Kone",
-            "position": "CB",
-            "status": "Questionable"
-          },
-          {
-            "name": "Keyon Martin",
-            "position": "CB",
-            "status": "Questionable"
-          },
-          {
-            "name": "Marlon Humphrey",
-            "position": "CB",
-            "status": "Questionable"
-          }
-        ],
-        "away": [
-          {
-            "name": "Tyson Campbell",
-            "position": "CB",
-            "status": "Out"
-          },
-          {
-            "name": "Tytus Howard",
-            "position": "T",
-            "status": "Questionable"
-          }
-        ]
+        "home": [],
+        "away": []
       },
       "weather": {
         "roof": "outdoors",
-        "summary": "Abierto (sin datos)",
-        "temp_c": null,
-        "wind_kmh": null,
-        "precip_prob_pct": null,
-        "weather_impact": "BAJO"
+        "summary": "1.8°C · Viento 7.2 km/h · Precip 0%",
+        "temp_c": 1.8,
+        "wind_kmh": 7.2,
+        "precip_prob_pct": 0,
+        "weather_impact": "MODERADO"
       },
-      "weather_impact": "BAJO",
+      "weather_impact": "MODERADO",
       "factors": [
         {
           "label": "Ataque Aéreo (EPA)",
-          "points": 0.12
+          "points": -0.17
         },
         {
           "label": "Ataque Terrestre (EPA)",
-          "points": -0.07
+          "points": 0.41
         },
         {
           "label": "Defensiva Total (EPA)",
-          "points": 0.09
+          "points": -1.15
         },
         {
           "label": "Fuerza Elo y Consistencia",
-          "points": 0.69
-        },
-        {
-          "label": "Localía y Descanso",
-          "points": 2.11
-        },
-        {
-          "label": "Mercado Vegas",
-          "points": 1.41
-        },
-        {
-          "label": "Ventaja QB Elo",
-          "points": 0.29
-        }
-      ]
-    },
-    {
-      "game_id": "2026_16_LAC_MIA",
-      "gameday": "2026-12-27",
-      "gametime": "13:00",
-      "status": "FINAL",
-      "home_abbr": "MIA",
-      "home_name": "Dolphins",
-      "away_abbr": "LAC",
-      "away_name": "Chargers",
-      "home_elo": 1297.5,
-      "away_elo": 1374.1,
-      "home_qb": "Malik Willis",
-      "away_qb": "Justin Herbert",
-      "home_qb_elo": 107.6,
-      "away_qb_elo": 120.4,
-      "qb_elo_diff": -12.8,
-      "home_win_prob": 32.3,
-      "away_win_prob": 67.7,
-      "nfelo_home_prob": 33.4,
-      "consensus": "UNANIME",
-      "consensus_picks": {
-        "model": "AWAY",
-        "vegas": "AWAY",
-        "nfelo": "AWAY"
-      },
-      "predicted_winner_abbr": "LAC",
-      "predicted_winner_name": "Chargers",
-      "predicted_margin_home": -5.35,
-      "projected_score": {
-        "home": 18,
-        "away": 24
-      },
-      "projected_diff": 6,
-      "margin_tiebreaker": {
-        "prob_over_6": 62.3,
-        "prob_6_or_less": 37.7,
-        "recommendation": "MAS_DE_6"
-      },
-      "actual_score": {
-        "home": 20,
-        "away": 22
-      },
-      "actual_margin_home": -2,
-      "model_hit_winner": true,
-      "model_hit_margin_6": false,
-      "confidence": "VENTAJA",
-      "upset_alert": false,
-      "vegas_spread_home": -4.5,
-      "injuries": {
-        "home": [
-          {
-            "name": "Jalen Reagor",
-            "position": "WR",
-            "status": "Out"
-          },
-          {
-            "name": "Jonah Savaiinaea",
-            "position": "G",
-            "status": "Out"
-          },
-          {
-            "name": "Julius Brents",
-            "position": "CB",
-            "status": "Questionable"
-          },
-          {
-            "name": "Trey Moore",
-            "position": "LB",
-            "status": "Questionable"
-          }
-        ],
-        "away": [
-          {
-            "name": "Tre Harris",
-            "position": "WR",
-            "status": "Out"
-          },
-          {
-            "name": "Isaiah World",
-            "position": "T",
-            "status": "Out"
-          },
-          {
-            "name": "Daiyan Henley",
-            "position": "LB",
-            "status": "Out"
-          },
-          {
-            "name": "Kimani Vidal",
-            "position": "RB",
-            "status": "Questionable"
-          },
-          {
-            "name": "David Njoku",
-            "position": "TE",
-            "status": "Questionable"
-          }
-        ]
-      },
-      "weather": {
-        "roof": "outdoors",
-        "summary": "Abierto (sin datos)",
-        "temp_c": null,
-        "wind_kmh": null,
-        "precip_prob_pct": null,
-        "weather_impact": "BAJO"
-      },
-      "weather_impact": "BAJO",
-      "factors": [
-        {
-          "label": "Ataque Aéreo (EPA)",
-          "points": 0.08
-        },
-        {
-          "label": "Ataque Terrestre (EPA)",
-          "points": -0.09
-        },
-        {
-          "label": "Defensiva Total (EPA)",
-          "points": -0.43
-        },
-        {
-          "label": "Fuerza Elo y Consistencia",
-          "points": 0.98
-        },
-        {
-          "label": "Localía y Descanso",
-          "points": 1.24
-        },
-        {
-          "label": "Mercado Vegas",
-          "points": -5.94
-        },
-        {
-          "label": "Ventaja QB Elo",
-          "points": -0.22
-        }
-      ]
-    },
-    {
-      "game_id": "2026_16_ARI_NO",
-      "gameday": "2026-12-27",
-      "gametime": "13:00",
-      "status": "FINAL",
-      "home_abbr": "NO",
-      "home_name": "Saints",
-      "away_abbr": "ARI",
-      "away_name": "Cardinals",
-      "home_elo": 1386.9,
-      "away_elo": 1311.9,
-      "home_qb": "Spencer Rattler",
-      "away_qb": "Carson Beck",
-      "home_qb_elo": 124.6,
-      "away_qb_elo": 73.9,
-      "qb_elo_diff": 50.7,
-      "home_win_prob": 72.6,
-      "away_win_prob": 27.4,
-      "nfelo_home_prob": 76.0,
-      "consensus": "UNANIME",
-      "consensus_picks": {
-        "model": "HOME",
-        "vegas": "HOME",
-        "nfelo": "HOME"
-      },
-      "predicted_winner_abbr": "NO",
-      "predicted_winner_name": "Saints",
-      "predicted_margin_home": 10.22,
-      "projected_score": {
-        "home": 27,
-        "away": 17
-      },
-      "projected_diff": 10,
-      "margin_tiebreaker": {
-        "prob_over_6": 72.1,
-        "prob_6_or_less": 27.9,
-        "recommendation": "MAS_DE_6"
-      },
-      "actual_score": {
-        "home": 41,
-        "away": 16
-      },
-      "actual_margin_home": 25,
-      "model_hit_winner": true,
-      "model_hit_margin_6": true,
-      "confidence": "SEGURO",
-      "upset_alert": false,
-      "vegas_spread_home": 7.5,
-      "injuries": {
-        "home": [
-          {
-            "name": "Tyler Shough",
-            "position": "QB",
-            "status": "Out"
-          },
-          {
-            "name": "Barion Brown",
-            "position": "WR",
-            "status": "Out"
-          },
-          {
-            "name": "Martin Emerson",
-            "position": "CB",
-            "status": "Out"
-          },
-          {
-            "name": "Anfernee Jennings",
-            "position": "LB",
-            "status": "Out"
-          }
-        ],
-        "away": [
-          {
-            "name": "Kedon Slovis",
-            "position": "QB",
-            "status": "Out"
-          },
-          {
-            "name": "Karson Sharar",
-            "position": "LB",
-            "status": "Out"
-          },
-          {
-            "name": "Ke'Shawn Williams",
-            "position": "WR",
-            "status": "Questionable"
-          }
-        ]
-      },
-      "weather": {
-        "roof": "dome",
-        "summary": "Techado (sin impacto)",
-        "temp_c": null,
-        "wind_kmh": null,
-        "precip_prob_pct": null,
-        "weather_impact": "BAJO"
-      },
-      "weather_impact": "BAJO",
-      "factors": [
-        {
-          "label": "Ataque Aéreo (EPA)",
-          "points": -0.09
-        },
-        {
-          "label": "Ataque Terrestre (EPA)",
-          "points": 0.52
-        },
-        {
-          "label": "Defensiva Total (EPA)",
-          "points": -0.43
-        },
-        {
-          "label": "Fuerza Elo y Consistencia",
-          "points": 0.06
-        },
-        {
-          "label": "Localía y Descanso",
-          "points": 2.11
-        },
-        {
-          "label": "Mercado Vegas",
-          "points": 5.83
-        },
-        {
-          "label": "Ventaja QB Elo",
-          "points": 0.99
-        }
-      ]
-    },
-    {
-      "game_id": "2026_16_NE_NYJ",
-      "gameday": "2026-12-27",
-      "gametime": "13:00",
-      "status": "FINAL",
-      "home_abbr": "NYJ",
-      "home_name": "Jets",
-      "away_abbr": "NE",
-      "away_name": "Patriots",
-      "home_elo": 1400.0,
-      "away_elo": 1581.8,
-      "home_qb": "Geno Smith",
-      "away_qb": "Tommy DeVito",
-      "home_qb_elo": 143.4,
-      "away_qb_elo": 101.4,
-      "qb_elo_diff": 42.1,
-      "home_win_prob": 61.9,
-      "away_win_prob": 38.1,
-      "nfelo_home_prob": 52.2,
-      "consensus": "UNANIME",
-      "consensus_picks": {
-        "model": "HOME",
-        "vegas": "HOME",
-        "nfelo": "HOME"
-      },
-      "predicted_winner_abbr": "NYJ",
-      "predicted_winner_name": "Jets",
-      "predicted_margin_home": 5.79,
-      "projected_score": {
-        "home": 23,
-        "away": 17
-      },
-      "projected_diff": 6,
-      "margin_tiebreaker": {
-        "prob_over_6": 57.1,
-        "prob_6_or_less": 42.9,
-        "recommendation": "MAS_DE_6"
-      },
-      "actual_score": {
-        "home": 34,
-        "away": 0
-      },
-      "actual_margin_home": 34,
-      "model_hit_winner": true,
-      "model_hit_margin_6": true,
-      "confidence": "VENTAJA",
-      "upset_alert": false,
-      "vegas_spread_home": 2.5,
-      "injuries": {
-        "home": [
-          {
-            "name": "Tyler Baron",
-            "position": "DE",
-            "status": "Out"
-          },
-          {
-            "name": "Anez Cooper",
-            "position": "G",
-            "status": "Out"
-          },
-          {
-            "name": "Dylan Parham",
-            "position": "G",
-            "status": "Doubtful"
-          },
-          {
-            "name": "Jeremy Ruckert",
-            "position": "TE",
-            "status": "Questionable"
-          },
-          {
-            "name": "David Bailey",
-            "position": "DE",
-            "status": "Questionable"
-          }
-        ],
-        "away": [
-          {
-            "name": "Drake Maye",
-            "position": "QB",
-            "status": "Out"
-          },
-          {
-            "name": "TreVeyon Henderson",
-            "position": "RB",
-            "status": "Out"
-          },
-          {
-            "name": "Tommy DeVito",
-            "position": "QB",
-            "status": "Questionable"
-          },
-          {
-            "name": "Rhamondre Stevenson",
-            "position": "RB",
-            "status": "Questionable"
-          },
-          {
-            "name": "Christian Gonzalez",
-            "position": "CB",
-            "status": "Questionable"
-          }
-        ]
-      },
-      "weather": {
-        "roof": "outdoors",
-        "summary": "Abierto (sin datos)",
-        "temp_c": null,
-        "wind_kmh": null,
-        "precip_prob_pct": null,
-        "weather_impact": "BAJO"
-      },
-      "weather_impact": "BAJO",
-      "factors": [
-        {
-          "label": "Ataque Aéreo (EPA)",
-          "points": -0.08
-        },
-        {
-          "label": "Ataque Terrestre (EPA)",
-          "points": -0.02
-        },
-        {
-          "label": "Defensiva Total (EPA)",
-          "points": 0.59
-        },
-        {
-          "label": "Fuerza Elo y Consistencia",
-          "points": 0.21
+          "points": -0.39
         },
         {
           "label": "Localía y Descanso",
@@ -1593,576 +238,50 @@
         },
         {
           "label": "Mercado Vegas",
-          "points": 0.92
+          "points": 6.81
         },
         {
           "label": "Ventaja QB Elo",
-          "points": 0.82
+          "points": 0.02
         }
       ]
     },
     {
-      "game_id": "2026_16_CAR_PIT",
-      "gameday": "2026-12-27",
-      "gametime": "13:00",
-      "status": "FINAL",
-      "home_abbr": "PIT",
-      "home_name": "Steelers",
-      "away_abbr": "CAR",
-      "away_name": "Panthers",
-      "home_elo": 1556.7,
-      "away_elo": 1525.4,
-      "home_qb": "Will Howard",
-      "away_qb": "Bryce Young",
-      "home_qb_elo": 76.7,
-      "away_qb_elo": 200.0,
-      "qb_elo_diff": -123.3,
-      "home_win_prob": 33.2,
-      "away_win_prob": 66.8,
-      "nfelo_home_prob": 38.7,
-      "consensus": "UNANIME",
-      "consensus_picks": {
-        "model": "AWAY",
-        "vegas": "AWAY",
-        "nfelo": "AWAY"
-      },
-      "predicted_winner_abbr": "CAR",
-      "predicted_winner_name": "Panthers",
-      "predicted_margin_home": -4.97,
-      "projected_score": {
-        "home": 19,
-        "away": 24
-      },
-      "projected_diff": 5,
-      "margin_tiebreaker": {
-        "prob_over_6": 61.7,
-        "prob_6_or_less": 38.3,
-        "recommendation": "MAS_DE_6"
-      },
-      "actual_score": {
-        "home": 6,
-        "away": 16
-      },
-      "actual_margin_home": -10,
-      "model_hit_winner": true,
-      "model_hit_margin_6": true,
-      "confidence": "VENTAJA",
-      "upset_alert": false,
-      "vegas_spread_home": -3.0,
-      "injuries": {
-        "home": [
-          {
-            "name": "Mason Rudolph",
-            "position": "QB",
-            "status": "Out"
-          },
-          {
-            "name": "Pat Freiermuth",
-            "position": "TE",
-            "status": "Out"
-          },
-          {
-            "name": "Donte Kent",
-            "position": "CB",
-            "status": "Out"
-          },
-          {
-            "name": "Sean Murphy-Bunting",
-            "position": "CB",
-            "status": "Out"
-          },
-          {
-            "name": "Mason McCormick",
-            "position": "G",
-            "status": "Out"
-          }
-        ],
-        "away": [
-          {
-            "name": "Patrick Jones II",
-            "position": "LB",
-            "status": "Out"
-          },
-          {
-            "name": "Darren Waller",
-            "position": "TE",
-            "status": "Doubtful"
-          },
-          {
-            "name": "Jalen Coker",
-            "position": "WR",
-            "status": "Questionable"
-          },
-          {
-            "name": "Jaycee Horn",
-            "position": "CB",
-            "status": "Questionable"
-          },
-          {
-            "name": "Ikem Ekwonu",
-            "position": "T",
-            "status": "Questionable"
-          }
-        ]
-      },
-      "weather": {
-        "roof": "outdoors",
-        "summary": "Abierto (sin datos)",
-        "temp_c": null,
-        "wind_kmh": null,
-        "precip_prob_pct": null,
-        "weather_impact": "BAJO"
-      },
-      "weather_impact": "BAJO",
-      "factors": [
-        {
-          "label": "Ataque Aéreo (EPA)",
-          "points": 0.28
-        },
-        {
-          "label": "Ataque Terrestre (EPA)",
-          "points": -1.19
-        },
-        {
-          "label": "Defensiva Total (EPA)",
-          "points": 1.69
-        },
-        {
-          "label": "Fuerza Elo y Consistencia",
-          "points": 0.18
-        },
-        {
-          "label": "Localía y Descanso",
-          "points": 2.11
-        },
-        {
-          "label": "Mercado Vegas",
-          "points": -4.47
-        },
-        {
-          "label": "Ventaja QB Elo",
-          "points": -2.32
-        }
-      ]
-    },
-    {
-      "game_id": "2026_16_TEN_LV",
-      "gameday": "2026-12-27",
-      "gametime": "16:05",
-      "status": "FINAL",
-      "home_abbr": "LV",
-      "home_name": "Raiders",
-      "away_abbr": "TEN",
-      "away_name": "Titans",
-      "home_elo": 1358.0,
-      "away_elo": 1327.5,
-      "home_qb": "Fernando Mendoza",
-      "away_qb": "Cam Ward",
-      "home_qb_elo": 120.6,
-      "away_qb_elo": 177.7,
-      "qb_elo_diff": -57.1,
-      "home_win_prob": 50.5,
-      "away_win_prob": 49.5,
-      "nfelo_home_prob": 52.4,
+      "game_id": "2026_17_WAS_JAX",
+      "gameday": "2027-01-02",
+      "gametime": "16:30",
+      "status": "PROGRAMADO",
+      "home_abbr": "JAX",
+      "home_name": "Jaguars",
+      "away_abbr": "WAS",
+      "away_name": "Commanders",
+      "home_elo": 1650.1,
+      "away_elo": 1484.8,
+      "home_qb": null,
+      "away_qb": null,
+      "home_qb_elo": null,
+      "away_qb_elo": null,
+      "qb_elo_diff": null,
+      "home_win_prob": 74.9,
+      "away_win_prob": 25.1,
+      "nfelo_home_prob": null,
       "consensus": "UNANIME",
       "consensus_picks": {
         "model": "HOME",
         "vegas": "HOME",
-        "nfelo": "HOME"
-      },
-      "predicted_winner_abbr": "LV",
-      "predicted_winner_name": "Raiders",
-      "predicted_margin_home": 1.57,
-      "projected_score": {
-        "home": 27,
-        "away": 25
-      },
-      "projected_diff": 2,
-      "margin_tiebreaker": {
-        "prob_over_6": 56.5,
-        "prob_6_or_less": 43.5,
-        "recommendation": "MAS_DE_6"
-      },
-      "actual_score": {
-        "home": 16,
-        "away": 10
-      },
-      "actual_margin_home": 6,
-      "model_hit_winner": true,
-      "model_hit_margin_6": false,
-      "confidence": "VOLADO",
-      "upset_alert": false,
-      "vegas_spread_home": 2.5,
-      "injuries": {
-        "home": [
-          {
-            "name": "Michael Mayer",
-            "position": "TE",
-            "status": "Out"
-          },
-          {
-            "name": "Maxx Crosby",
-            "position": "DE",
-            "status": "Questionable"
-          }
-        ],
-        "away": [
-          {
-            "name": "Carnell Tate",
-            "position": "WR",
-            "status": "Out"
-          },
-          {
-            "name": "John Franklin-Myers",
-            "position": "DE",
-            "status": "Out"
-          },
-          {
-            "name": "Truman Jones",
-            "position": "DE",
-            "status": "Out"
-          },
-          {
-            "name": "James Williams",
-            "position": "LB",
-            "status": "Questionable"
-          }
-        ]
-      },
-      "weather": {
-        "roof": "dome",
-        "summary": "Techado (sin impacto)",
-        "temp_c": null,
-        "wind_kmh": null,
-        "precip_prob_pct": null,
-        "weather_impact": "BAJO"
-      },
-      "weather_impact": "BAJO",
-      "factors": [
-        {
-          "label": "Ataque Aéreo (EPA)",
-          "points": 0.06
-        },
-        {
-          "label": "Ataque Terrestre (EPA)",
-          "points": -0.39
-        },
-        {
-          "label": "Defensiva Total (EPA)",
-          "points": -0.18
-        },
-        {
-          "label": "Fuerza Elo y Consistencia",
-          "points": 0.99
-        },
-        {
-          "label": "Localía y Descanso",
-          "points": 2.11
-        },
-        {
-          "label": "Mercado Vegas",
-          "points": 0.92
-        },
-        {
-          "label": "Ventaja QB Elo",
-          "points": -1.06
-        }
-      ]
-    },
-    {
-      "game_id": "2026_16_SF_KC",
-      "gameday": "2026-12-27",
-      "gametime": "16:25",
-      "status": "FINAL",
-      "home_abbr": "KC",
-      "home_name": "Chiefs",
-      "away_abbr": "SF",
-      "away_name": "49ers",
-      "home_elo": 1573.5,
-      "away_elo": 1718.6,
-      "home_qb": "Patrick Mahomes",
-      "away_qb": "Brock Purdy",
-      "home_qb_elo": 205.7,
-      "away_qb_elo": 260.9,
-      "qb_elo_diff": -55.1,
-      "home_win_prob": 43.2,
-      "away_win_prob": 56.8,
-      "nfelo_home_prob": 44.3,
-      "consensus": "UNANIME",
-      "consensus_picks": {
-        "model": "AWAY",
-        "vegas": "AWAY",
-        "nfelo": "AWAY"
-      },
-      "predicted_winner_abbr": "SF",
-      "predicted_winner_name": "49ers",
-      "predicted_margin_home": -1.09,
-      "projected_score": {
-        "home": 23,
-        "away": 24
-      },
-      "projected_diff": 1,
-      "margin_tiebreaker": {
-        "prob_over_6": 54.2,
-        "prob_6_or_less": 45.8,
-        "recommendation": "MAS_DE_6"
-      },
-      "actual_score": {
-        "home": 20,
-        "away": 9
-      },
-      "actual_margin_home": 11,
-      "model_hit_winner": false,
-      "model_hit_margin_6": true,
-      "confidence": "VOLADO",
-      "upset_alert": false,
-      "vegas_spread_home": -1.5,
-      "injuries": {
-        "home": [
-          {
-            "name": "Felix Anudike-Uzomah",
-            "position": "DE",
-            "status": "Out"
-          },
-          {
-            "name": "Creed Humphrey",
-            "position": "C",
-            "status": "Questionable"
-          }
-        ],
-        "away": [
-          {
-            "name": "Deebo Samuel Sr.",
-            "position": "WR",
-            "status": "Out"
-          },
-          {
-            "name": "Mike Evans",
-            "position": "WR",
-            "status": "Out"
-          },
-          {
-            "name": "Deommodore Lenoir",
-            "position": "CB",
-            "status": "Out"
-          },
-          {
-            "name": "Dominick Puni",
-            "position": "G",
-            "status": "Out"
-          },
-          {
-            "name": "Isaac Guerendo",
-            "position": "RB",
-            "status": "Questionable"
-          }
-        ]
-      },
-      "weather": {
-        "roof": "outdoors",
-        "summary": "Abierto (sin datos)",
-        "temp_c": null,
-        "wind_kmh": null,
-        "precip_prob_pct": null,
-        "weather_impact": "BAJO"
-      },
-      "weather_impact": "BAJO",
-      "factors": [
-        {
-          "label": "Ataque Aéreo (EPA)",
-          "points": 0.24
-        },
-        {
-          "label": "Ataque Terrestre (EPA)",
-          "points": 0.03
-        },
-        {
-          "label": "Defensiva Total (EPA)",
-          "points": -0.2
-        },
-        {
-          "label": "Fuerza Elo y Consistencia",
-          "points": 0.48
-        },
-        {
-          "label": "Localía y Descanso",
-          "points": 0.95
-        },
-        {
-          "label": "Mercado Vegas",
-          "points": -3.0
-        },
-        {
-          "label": "Ventaja QB Elo",
-          "points": -1.03
-        }
-      ]
-    },
-    {
-      "game_id": "2026_16_JAX_DAL",
-      "gameday": "2026-12-27",
-      "gametime": "20:20",
-      "status": "FINAL",
-      "home_abbr": "DAL",
-      "home_name": "Cowboys",
-      "away_abbr": "JAX",
-      "away_name": "Jaguars",
-      "home_elo": 1431.1,
-      "away_elo": 1639.8,
-      "home_qb": "Dak Prescott",
-      "away_qb": "Trevor Lawrence",
-      "home_qb_elo": 235.7,
-      "away_qb_elo": 174.8,
-      "qb_elo_diff": 60.8,
-      "home_win_prob": 35.1,
-      "away_win_prob": 64.9,
-      "nfelo_home_prob": 38.7,
-      "consensus": "UNANIME",
-      "consensus_picks": {
-        "model": "AWAY",
-        "vegas": "AWAY",
-        "nfelo": "AWAY"
+        "nfelo": null
       },
       "predicted_winner_abbr": "JAX",
       "predicted_winner_name": "Jaguars",
-      "predicted_margin_home": -4.22,
+      "predicted_margin_home": 8.02,
       "projected_score": {
         "home": 27,
-        "away": 31
+        "away": 19
       },
-      "projected_diff": 4,
+      "projected_diff": 8,
       "margin_tiebreaker": {
-        "prob_over_6": 62.1,
-        "prob_6_or_less": 37.9,
-        "recommendation": "MAS_DE_6"
-      },
-      "actual_score": {
-        "home": 24,
-        "away": 30
-      },
-      "actual_margin_home": -6,
-      "model_hit_winner": true,
-      "model_hit_margin_6": false,
-      "confidence": "VENTAJA",
-      "upset_alert": false,
-      "vegas_spread_home": -3.0,
-      "injuries": {
-        "home": [
-          {
-            "name": "Camden Brown",
-            "position": "WR",
-            "status": "Out"
-          },
-          {
-            "name": "Tyler Goodson",
-            "position": "RB",
-            "status": "Questionable"
-          },
-          {
-            "name": "Otito Ogbonnia",
-            "position": "DE",
-            "status": "Questionable"
-          }
-        ],
-        "away": [
-          {
-            "name": "LeQuint Allen Jr.",
-            "position": "RB",
-            "status": "Out"
-          },
-          {
-            "name": "Zach Durfee",
-            "position": "DE",
-            "status": "Out"
-          },
-          {
-            "name": "Travis Hunter",
-            "position": "CB",
-            "status": "Questionable"
-          },
-          {
-            "name": "Daniel Faalele",
-            "position": "G",
-            "status": "Questionable"
-          }
-        ]
-      },
-      "weather": {
-        "roof": "closed",
-        "summary": "Techado (sin impacto)",
-        "temp_c": null,
-        "wind_kmh": null,
-        "precip_prob_pct": null,
-        "weather_impact": "BAJO"
-      },
-      "weather_impact": "BAJO",
-      "factors": [
-        {
-          "label": "Ataque Aéreo (EPA)",
-          "points": -0.18
-        },
-        {
-          "label": "Ataque Terrestre (EPA)",
-          "points": 0.44
-        },
-        {
-          "label": "Defensiva Total (EPA)",
-          "points": -3.07
-        },
-        {
-          "label": "Fuerza Elo y Consistencia",
-          "points": 0.69
-        },
-        {
-          "label": "Localía y Descanso",
-          "points": 2.11
-        },
-        {
-          "label": "Mercado Vegas",
-          "points": -4.47
-        },
-        {
-          "label": "Ventaja QB Elo",
-          "points": 1.18
-        }
-      ]
-    },
-    {
-      "game_id": "2026_16_NYG_DET",
-      "gameday": "2026-12-28",
-      "gametime": "20:15",
-      "status": "PROGRAMADO",
-      "home_abbr": "DET",
-      "home_name": "Lions",
-      "away_abbr": "NYG",
-      "away_name": "Giants",
-      "home_elo": 1640.6,
-      "away_elo": 1492.1,
-      "home_qb": "Jared Goff",
-      "away_qb": "J.J. McCarthy",
-      "home_qb_elo": 212.5,
-      "away_qb_elo": 99.7,
-      "qb_elo_diff": 112.8,
-      "home_win_prob": 72.6,
-      "away_win_prob": 27.4,
-      "nfelo_home_prob": 74.5,
-      "consensus": "UNANIME",
-      "consensus_picks": {
-        "model": "HOME",
-        "vegas": "HOME",
-        "nfelo": "HOME"
-      },
-      "predicted_winner_abbr": "DET",
-      "predicted_winner_name": "Lions",
-      "predicted_margin_home": 10.26,
-      "projected_score": {
-        "home": 30,
-        "away": 20
-      },
-      "projected_diff": 10,
-      "margin_tiebreaker": {
-        "prob_over_6": 71.8,
-        "prob_6_or_less": 28.2,
+        "prob_over_6": 64.0,
+        "prob_6_or_less": 36.0,
         "recommendation": "MAS_DE_6"
       },
       "actual_score": null,
@@ -2173,55 +292,97 @@
       "upset_alert": false,
       "vegas_spread_home": 7.0,
       "injuries": {
-        "home": [
-          {
-            "name": "Blake Miller",
-            "position": "T",
-            "status": "Out"
-          },
-          {
-            "name": "Giovanni Manu",
-            "position": "T",
-            "status": "Out"
-          },
-          {
-            "name": "Amon-Ra St. Brown",
-            "position": "WR",
-            "status": "Questionable"
-          },
-          {
-            "name": "Isiah Pacheco",
-            "position": "RB",
-            "status": "Questionable"
-          },
-          {
-            "name": "Tyler Lacy",
-            "position": "DE",
-            "status": "Questionable"
-          }
-        ],
-        "away": [
-          {
-            "name": "Darnell Mooney",
-            "position": "WR",
-            "status": "Out"
-          },
-          {
-            "name": "Deonte Banks",
-            "position": "CB",
-            "status": "Out"
-          },
-          {
-            "name": "Paulson Adebo",
-            "position": "CB",
-            "status": "Out"
-          },
-          {
-            "name": "Jon Runyan",
-            "position": "G",
-            "status": "Out"
-          }
-        ]
+        "home": [],
+        "away": []
+      },
+      "weather": {
+        "roof": "outdoors",
+        "summary": "19.0°C · Viento 4.9 km/h · Precip 3%",
+        "temp_c": 19.0,
+        "wind_kmh": 4.9,
+        "precip_prob_pct": 3,
+        "weather_impact": "BAJO"
+      },
+      "weather_impact": "BAJO",
+      "factors": [
+        {
+          "label": "Ataque Aéreo (EPA)",
+          "points": 0.12
+        },
+        {
+          "label": "Ataque Terrestre (EPA)",
+          "points": 0.26
+        },
+        {
+          "label": "Defensiva Total (EPA)",
+          "points": 1.3
+        },
+        {
+          "label": "Fuerza Elo y Consistencia",
+          "points": -0.56
+        },
+        {
+          "label": "Localía y Descanso",
+          "points": 1.82
+        },
+        {
+          "label": "Mercado Vegas",
+          "points": 5.33
+        },
+        {
+          "label": "Ventaja QB Elo",
+          "points": 0.02
+        }
+      ]
+    },
+    {
+      "game_id": "2026_17_KC_LAC",
+      "gameday": "2027-01-02",
+      "gametime": "20:00",
+      "status": "PROGRAMADO",
+      "home_abbr": "LAC",
+      "home_name": "Chargers",
+      "away_abbr": "KC",
+      "away_name": "Chiefs",
+      "home_elo": 1384.1,
+      "away_elo": 1606.6,
+      "home_qb": null,
+      "away_qb": null,
+      "home_qb_elo": null,
+      "away_qb_elo": null,
+      "qb_elo_diff": null,
+      "home_win_prob": 20.8,
+      "away_win_prob": 79.2,
+      "nfelo_home_prob": null,
+      "consensus": "UNANIME",
+      "consensus_picks": {
+        "model": "AWAY",
+        "vegas": "AWAY",
+        "nfelo": null
+      },
+      "predicted_winner_abbr": "KC",
+      "predicted_winner_name": "Chiefs",
+      "predicted_margin_home": -7.64,
+      "projected_score": {
+        "home": 17,
+        "away": 24
+      },
+      "projected_diff": 7,
+      "margin_tiebreaker": {
+        "prob_over_6": 64.9,
+        "prob_6_or_less": 35.1,
+        "recommendation": "MAS_DE_6"
+      },
+      "actual_score": null,
+      "actual_margin_home": null,
+      "model_hit_winner": null,
+      "model_hit_margin_6": null,
+      "confidence": "SEGURO",
+      "upset_alert": false,
+      "vegas_spread_home": -7.0,
+      "injuries": {
+        "home": [],
+        "away": []
       },
       "weather": {
         "roof": "dome",
@@ -2235,19 +396,19 @@
       "factors": [
         {
           "label": "Ataque Aéreo (EPA)",
-          "points": -0.04
+          "points": -0.01
         },
         {
           "label": "Ataque Terrestre (EPA)",
-          "points": 0.05
+          "points": -0.38
         },
         {
           "label": "Defensiva Total (EPA)",
-          "points": -0.11
+          "points": -1.02
         },
         {
           "label": "Fuerza Elo y Consistencia",
-          "points": -0.39
+          "points": 0.68
         },
         {
           "label": "Localía y Descanso",
@@ -2255,11 +416,1168 @@
         },
         {
           "label": "Mercado Vegas",
-          "points": 5.34
+          "points": -8.41
         },
         {
           "label": "Ventaja QB Elo",
-          "points": 2.17
+          "points": 0.02
+        }
+      ]
+    },
+    {
+      "game_id": "2026_17_NO_ATL",
+      "gameday": "2027-01-03",
+      "gametime": "13:00",
+      "status": "PROGRAMADO",
+      "home_abbr": "ATL",
+      "home_name": "Falcons",
+      "away_abbr": "NO",
+      "away_name": "Saints",
+      "home_elo": 1354.5,
+      "away_elo": 1407.2,
+      "home_qb": null,
+      "away_qb": null,
+      "home_qb_elo": null,
+      "away_qb_elo": null,
+      "qb_elo_diff": null,
+      "home_win_prob": 37.0,
+      "away_win_prob": 63.0,
+      "nfelo_home_prob": null,
+      "consensus": "UNANIME",
+      "consensus_picks": {
+        "model": "AWAY",
+        "vegas": "AWAY",
+        "nfelo": null
+      },
+      "predicted_winner_abbr": "NO",
+      "predicted_winner_name": "Saints",
+      "predicted_margin_home": -2.45,
+      "projected_score": {
+        "home": 21,
+        "away": 24
+      },
+      "projected_diff": 3,
+      "margin_tiebreaker": {
+        "prob_over_6": 54.5,
+        "prob_6_or_less": 45.5,
+        "recommendation": "MAS_DE_6"
+      },
+      "actual_score": null,
+      "actual_margin_home": null,
+      "model_hit_winner": null,
+      "model_hit_margin_6": null,
+      "confidence": "VENTAJA",
+      "upset_alert": false,
+      "vegas_spread_home": -3.0,
+      "injuries": {
+        "home": [],
+        "away": []
+      },
+      "weather": {
+        "roof": "outdoors",
+        "summary": "15.4°C · Viento 12.2 km/h · Precip 0%",
+        "temp_c": 15.4,
+        "wind_kmh": 12.2,
+        "precip_prob_pct": 0,
+        "weather_impact": "BAJO"
+      },
+      "weather_impact": "BAJO",
+      "factors": [
+        {
+          "label": "Ataque Aéreo (EPA)",
+          "points": 0.16
+        },
+        {
+          "label": "Ataque Terrestre (EPA)",
+          "points": -0.68
+        },
+        {
+          "label": "Defensiva Total (EPA)",
+          "points": 0.53
+        },
+        {
+          "label": "Fuerza Elo y Consistencia",
+          "points": 0.42
+        },
+        {
+          "label": "Localía y Descanso",
+          "points": 2.11
+        },
+        {
+          "label": "Mercado Vegas",
+          "points": -4.48
+        },
+        {
+          "label": "Ventaja QB Elo",
+          "points": 0.02
+        }
+      ]
+    },
+    {
+      "game_id": "2026_17_SEA_CAR",
+      "gameday": "2027-01-03",
+      "gametime": "13:00",
+      "status": "PROGRAMADO",
+      "home_abbr": "CAR",
+      "home_name": "Panthers",
+      "away_abbr": "SEA",
+      "away_name": "Seahawks",
+      "home_elo": 1555.8,
+      "away_elo": 1681.8,
+      "home_qb": null,
+      "away_qb": null,
+      "home_qb_elo": null,
+      "away_qb_elo": null,
+      "qb_elo_diff": null,
+      "home_win_prob": 33.1,
+      "away_win_prob": 66.9,
+      "nfelo_home_prob": null,
+      "consensus": "UNANIME",
+      "consensus_picks": {
+        "model": "AWAY",
+        "vegas": "AWAY",
+        "nfelo": null
+      },
+      "predicted_winner_abbr": "SEA",
+      "predicted_winner_name": "Seahawks",
+      "predicted_margin_home": -3.72,
+      "projected_score": {
+        "home": 21,
+        "away": 24
+      },
+      "projected_diff": 3,
+      "margin_tiebreaker": {
+        "prob_over_6": 58.2,
+        "prob_6_or_less": 41.8,
+        "recommendation": "MAS_DE_6"
+      },
+      "actual_score": null,
+      "actual_margin_home": null,
+      "model_hit_winner": null,
+      "model_hit_margin_6": null,
+      "confidence": "VENTAJA",
+      "upset_alert": false,
+      "vegas_spread_home": -3.0,
+      "injuries": {
+        "home": [],
+        "away": []
+      },
+      "weather": {
+        "roof": "outdoors",
+        "summary": "8.3°C · Viento 7.1 km/h · Precip 0%",
+        "temp_c": 8.3,
+        "wind_kmh": 7.1,
+        "precip_prob_pct": 0,
+        "weather_impact": "BAJO"
+      },
+      "weather_impact": "BAJO",
+      "factors": [
+        {
+          "label": "Ataque Aéreo (EPA)",
+          "points": 0.06
+        },
+        {
+          "label": "Ataque Terrestre (EPA)",
+          "points": 0.2
+        },
+        {
+          "label": "Defensiva Total (EPA)",
+          "points": -0.24
+        },
+        {
+          "label": "Fuerza Elo y Consistencia",
+          "points": 0.33
+        },
+        {
+          "label": "Localía y Descanso",
+          "points": 1.53
+        },
+        {
+          "label": "Mercado Vegas",
+          "points": -4.48
+        },
+        {
+          "label": "Ventaja QB Elo",
+          "points": 0.02
+        }
+      ]
+    },
+    {
+      "game_id": "2026_17_IND_CLE",
+      "gameday": "2027-01-03",
+      "gametime": "13:00",
+      "status": "PROGRAMADO",
+      "home_abbr": "CLE",
+      "home_name": "Browns",
+      "away_abbr": "IND",
+      "away_name": "Colts",
+      "home_elo": 1458.5,
+      "away_elo": 1368.0,
+      "home_qb": null,
+      "away_qb": null,
+      "home_qb_elo": null,
+      "away_qb_elo": null,
+      "qb_elo_diff": null,
+      "home_win_prob": 50.9,
+      "away_win_prob": 49.1,
+      "nfelo_home_prob": null,
+      "consensus": "UNANIME",
+      "consensus_picks": {
+        "model": "HOME",
+        "vegas": "HOME",
+        "nfelo": null
+      },
+      "predicted_winner_abbr": "CLE",
+      "predicted_winner_name": "Browns",
+      "predicted_margin_home": 1.82,
+      "projected_score": {
+        "home": 21,
+        "away": 20
+      },
+      "projected_diff": 1,
+      "margin_tiebreaker": {
+        "prob_over_6": 53.2,
+        "prob_6_or_less": 46.8,
+        "recommendation": "MAS_DE_6"
+      },
+      "actual_score": null,
+      "actual_margin_home": null,
+      "model_hit_winner": null,
+      "model_hit_margin_6": null,
+      "confidence": "VOLADO",
+      "upset_alert": false,
+      "vegas_spread_home": 4.5,
+      "injuries": {
+        "home": [],
+        "away": []
+      },
+      "weather": {
+        "roof": "outdoors",
+        "summary": "6.3°C · Viento 10.2 km/h · Precip 1%",
+        "temp_c": 6.3,
+        "wind_kmh": 10.2,
+        "precip_prob_pct": 1,
+        "weather_impact": "BAJO"
+      },
+      "weather_impact": "BAJO",
+      "factors": [
+        {
+          "label": "Ataque Aéreo (EPA)",
+          "points": -0.14
+        },
+        {
+          "label": "Ataque Terrestre (EPA)",
+          "points": -0.38
+        },
+        {
+          "label": "Defensiva Total (EPA)",
+          "points": 0.58
+        },
+        {
+          "label": "Fuerza Elo y Consistencia",
+          "points": -0.58
+        },
+        {
+          "label": "Localía y Descanso",
+          "points": 1.82
+        },
+        {
+          "label": "Mercado Vegas",
+          "points": 2.88
+        },
+        {
+          "label": "Ventaja QB Elo",
+          "points": 0.02
+        }
+      ]
+    },
+    {
+      "game_id": "2026_17_NYG_DAL",
+      "gameday": "2027-01-03",
+      "gametime": "13:00",
+      "status": "PROGRAMADO",
+      "home_abbr": "DAL",
+      "home_name": "Cowboys",
+      "away_abbr": "NYG",
+      "away_name": "Giants",
+      "home_elo": 1420.8,
+      "away_elo": 1482.8,
+      "home_qb": null,
+      "away_qb": null,
+      "home_qb_elo": null,
+      "away_qb_elo": null,
+      "qb_elo_diff": null,
+      "home_win_prob": 44.6,
+      "away_win_prob": 55.4,
+      "nfelo_home_prob": null,
+      "consensus": "MAYORIA",
+      "consensus_picks": {
+        "model": "AWAY",
+        "vegas": null,
+        "nfelo": null
+      },
+      "predicted_winner_abbr": "NYG",
+      "predicted_winner_name": "Giants",
+      "predicted_margin_home": -0.36,
+      "projected_score": {
+        "home": 22,
+        "away": 23
+      },
+      "projected_diff": 1,
+      "margin_tiebreaker": {
+        "prob_over_6": 56.9,
+        "prob_6_or_less": 43.1,
+        "recommendation": "MAS_DE_6"
+      },
+      "actual_score": null,
+      "actual_margin_home": null,
+      "model_hit_winner": null,
+      "model_hit_margin_6": null,
+      "confidence": "VOLADO",
+      "upset_alert": false,
+      "vegas_spread_home": null,
+      "injuries": {
+        "home": [],
+        "away": []
+      },
+      "weather": {
+        "roof": "outdoors",
+        "summary": "19.6°C · Viento 25.6 km/h · Precip 44%",
+        "temp_c": 19.6,
+        "wind_kmh": 25.6,
+        "precip_prob_pct": 44,
+        "weather_impact": "ALTO"
+      },
+      "weather_impact": "ALTO",
+      "factors": [
+        {
+          "label": "Ataque Aéreo (EPA)",
+          "points": 0.01
+        },
+        {
+          "label": "Ataque Terrestre (EPA)",
+          "points": 0.11
+        },
+        {
+          "label": "Defensiva Total (EPA)",
+          "points": -1.29
+        },
+        {
+          "label": "Fuerza Elo y Consistencia",
+          "points": 0.06
+        },
+        {
+          "label": "Localía y Descanso",
+          "points": 2.4
+        },
+        {
+          "label": "Mercado Vegas",
+          "points": -2.2
+        },
+        {
+          "label": "Ventaja QB Elo",
+          "points": 0.02
+        }
+      ]
+    },
+    {
+      "game_id": "2026_17_BUF_MIA",
+      "gameday": "2027-01-03",
+      "gametime": "13:00",
+      "status": "PROGRAMADO",
+      "home_abbr": "MIA",
+      "home_name": "Dolphins",
+      "away_abbr": "BUF",
+      "away_name": "Bills",
+      "home_elo": 1287.6,
+      "away_elo": 1734.7,
+      "home_qb": null,
+      "away_qb": null,
+      "home_qb_elo": null,
+      "away_qb_elo": null,
+      "qb_elo_diff": null,
+      "home_win_prob": 10.3,
+      "away_win_prob": 89.7,
+      "nfelo_home_prob": null,
+      "consensus": "UNANIME",
+      "consensus_picks": {
+        "model": "AWAY",
+        "vegas": "AWAY",
+        "nfelo": null
+      },
+      "predicted_winner_abbr": "BUF",
+      "predicted_winner_name": "Bills",
+      "predicted_margin_home": -12.83,
+      "projected_score": {
+        "home": 15,
+        "away": 28
+      },
+      "projected_diff": 13,
+      "margin_tiebreaker": {
+        "prob_over_6": 79.7,
+        "prob_6_or_less": 20.3,
+        "recommendation": "MAS_DE_6"
+      },
+      "actual_score": null,
+      "actual_margin_home": null,
+      "model_hit_winner": null,
+      "model_hit_margin_6": null,
+      "confidence": "SEGURO",
+      "upset_alert": false,
+      "vegas_spread_home": -16.5,
+      "injuries": {
+        "home": [],
+        "away": []
+      },
+      "weather": {
+        "roof": "outdoors",
+        "summary": "23.9°C · Viento 23.1 km/h · Precip 3%",
+        "temp_c": 23.9,
+        "wind_kmh": 23.1,
+        "precip_prob_pct": 3,
+        "weather_impact": "MODERADO"
+      },
+      "weather_impact": "MODERADO",
+      "factors": [
+        {
+          "label": "Ataque Aéreo (EPA)",
+          "points": 0.28
+        },
+        {
+          "label": "Ataque Terrestre (EPA)",
+          "points": -0.62
+        },
+        {
+          "label": "Defensiva Total (EPA)",
+          "points": 0.27
+        },
+        {
+          "label": "Fuerza Elo y Consistencia",
+          "points": 1.46
+        },
+        {
+          "label": "Localía y Descanso",
+          "points": 1.53
+        },
+        {
+          "label": "Mercado Vegas",
+          "points": -17.73
+        },
+        {
+          "label": "Ventaja QB Elo",
+          "points": 0.02
+        }
+      ]
+    },
+    {
+      "game_id": "2026_17_MIN_NYJ",
+      "gameday": "2027-01-03",
+      "gametime": "13:00",
+      "status": "PROGRAMADO",
+      "home_abbr": "NYJ",
+      "home_name": "Jets",
+      "away_abbr": "MIN",
+      "away_name": "Vikings",
+      "home_elo": 1451.7,
+      "away_elo": 1575.0,
+      "home_qb": null,
+      "away_qb": null,
+      "home_qb_elo": null,
+      "away_qb_elo": null,
+      "qb_elo_diff": null,
+      "home_win_prob": 30.8,
+      "away_win_prob": 69.2,
+      "nfelo_home_prob": null,
+      "consensus": "UNANIME",
+      "consensus_picks": {
+        "model": "AWAY",
+        "vegas": "AWAY",
+        "nfelo": null
+      },
+      "predicted_winner_abbr": "MIN",
+      "predicted_winner_name": "Vikings",
+      "predicted_margin_home": -3.69,
+      "projected_score": {
+        "home": 17,
+        "away": 20
+      },
+      "projected_diff": 3,
+      "margin_tiebreaker": {
+        "prob_over_6": 55.9,
+        "prob_6_or_less": 44.1,
+        "recommendation": "MAS_DE_6"
+      },
+      "actual_score": null,
+      "actual_margin_home": null,
+      "model_hit_winner": null,
+      "model_hit_margin_6": null,
+      "confidence": "VENTAJA",
+      "upset_alert": false,
+      "vegas_spread_home": -4.5,
+      "injuries": {
+        "home": [],
+        "away": []
+      },
+      "weather": {
+        "roof": "outdoors",
+        "summary": "4.7°C · Viento 8.4 km/h · Precip 8%",
+        "temp_c": 4.7,
+        "wind_kmh": 8.4,
+        "precip_prob_pct": 8,
+        "weather_impact": "BAJO"
+      },
+      "weather_impact": "BAJO",
+      "factors": [
+        {
+          "label": "Ataque Aéreo (EPA)",
+          "points": -0.24
+        },
+        {
+          "label": "Ataque Terrestre (EPA)",
+          "points": -0.11
+        },
+        {
+          "label": "Defensiva Total (EPA)",
+          "points": 1.04
+        },
+        {
+          "label": "Fuerza Elo y Consistencia",
+          "points": -0.01
+        },
+        {
+          "label": "Localía y Descanso",
+          "points": 1.82
+        },
+        {
+          "label": "Mercado Vegas",
+          "points": -5.95
+        },
+        {
+          "label": "Ventaja QB Elo",
+          "points": 0.02
+        }
+      ]
+    },
+    {
+      "game_id": "2026_17_LA_TB",
+      "gameday": "2027-01-03",
+      "gametime": "13:00",
+      "status": "PROGRAMADO",
+      "home_abbr": "TB",
+      "home_name": "Buccaneers",
+      "away_abbr": "LA",
+      "away_name": "Rams",
+      "home_elo": 1450.5,
+      "away_elo": 1583.9,
+      "home_qb": null,
+      "away_qb": null,
+      "home_qb_elo": null,
+      "away_qb_elo": null,
+      "qb_elo_diff": null,
+      "home_win_prob": 31.8,
+      "away_win_prob": 68.2,
+      "nfelo_home_prob": null,
+      "consensus": "UNANIME",
+      "consensus_picks": {
+        "model": "AWAY",
+        "vegas": "AWAY",
+        "nfelo": null
+      },
+      "predicted_winner_abbr": "LA",
+      "predicted_winner_name": "Rams",
+      "predicted_margin_home": -3.43,
+      "projected_score": {
+        "home": 20,
+        "away": 23
+      },
+      "projected_diff": 3,
+      "margin_tiebreaker": {
+        "prob_over_6": 56.1,
+        "prob_6_or_less": 43.9,
+        "recommendation": "MAS_DE_6"
+      },
+      "actual_score": null,
+      "actual_margin_home": null,
+      "model_hit_winner": null,
+      "model_hit_margin_6": null,
+      "confidence": "VENTAJA",
+      "upset_alert": false,
+      "vegas_spread_home": -3.5,
+      "injuries": {
+        "home": [],
+        "away": []
+      },
+      "weather": {
+        "roof": "outdoors",
+        "summary": "21.1°C · Viento 16.2 km/h · Precip 0%",
+        "temp_c": 21.1,
+        "wind_kmh": 16.2,
+        "precip_prob_pct": 0,
+        "weather_impact": "MODERADO"
+      },
+      "weather_impact": "MODERADO",
+      "factors": [
+        {
+          "label": "Ataque Aéreo (EPA)",
+          "points": -0.01
+        },
+        {
+          "label": "Ataque Terrestre (EPA)",
+          "points": -0.01
+        },
+        {
+          "label": "Defensiva Total (EPA)",
+          "points": 0.69
+        },
+        {
+          "label": "Fuerza Elo y Consistencia",
+          "points": 0.01
+        },
+        {
+          "label": "Localía y Descanso",
+          "points": 1.53
+        },
+        {
+          "label": "Mercado Vegas",
+          "points": -4.97
+        },
+        {
+          "label": "Ventaja QB Elo",
+          "points": 0.02
+        }
+      ]
+    },
+    {
+      "game_id": "2026_17_PIT_TEN",
+      "gameday": "2027-01-03",
+      "gametime": "13:00",
+      "status": "PROGRAMADO",
+      "home_abbr": "TEN",
+      "home_name": "Titans",
+      "away_abbr": "PIT",
+      "away_name": "Steelers",
+      "home_elo": 1312.9,
+      "away_elo": 1526.2,
+      "home_qb": null,
+      "away_qb": null,
+      "home_qb_elo": null,
+      "away_qb_elo": null,
+      "qb_elo_diff": null,
+      "home_win_prob": 42.7,
+      "away_win_prob": 57.3,
+      "nfelo_home_prob": null,
+      "consensus": "UNANIME",
+      "consensus_picks": {
+        "model": "AWAY",
+        "vegas": "AWAY",
+        "nfelo": null
+      },
+      "predicted_winner_abbr": "PIT",
+      "predicted_winner_name": "Steelers",
+      "predicted_margin_home": -0.96,
+      "projected_score": {
+        "home": 19,
+        "away": 20
+      },
+      "projected_diff": 1,
+      "margin_tiebreaker": {
+        "prob_over_6": 53.1,
+        "prob_6_or_less": 46.9,
+        "recommendation": "MAS_DE_6"
+      },
+      "actual_score": null,
+      "actual_margin_home": null,
+      "model_hit_winner": null,
+      "model_hit_margin_6": null,
+      "confidence": "VOLADO",
+      "upset_alert": false,
+      "vegas_spread_home": -1.5,
+      "injuries": {
+        "home": [],
+        "away": []
+      },
+      "weather": {
+        "roof": "outdoors",
+        "summary": "15.6°C · Viento 12.4 km/h · Precip 1%",
+        "temp_c": 15.6,
+        "wind_kmh": 12.4,
+        "precip_prob_pct": 1,
+        "weather_impact": "BAJO"
+      },
+      "weather_impact": "BAJO",
+      "factors": [
+        {
+          "label": "Ataque Aéreo (EPA)",
+          "points": -0.16
+        },
+        {
+          "label": "Ataque Terrestre (EPA)",
+          "points": 0.56
+        },
+        {
+          "label": "Defensiva Total (EPA)",
+          "points": -1.71
+        },
+        {
+          "label": "Fuerza Elo y Consistencia",
+          "points": 0.09
+        },
+        {
+          "label": "Localía y Descanso",
+          "points": 2.11
+        },
+        {
+          "label": "Mercado Vegas",
+          "points": -3.01
+        },
+        {
+          "label": "Ventaja QB Elo",
+          "points": 0.02
+        }
+      ]
+    },
+    {
+      "game_id": "2026_17_LV_ARI",
+      "gameday": "2027-01-03",
+      "gametime": "16:05",
+      "status": "PROGRAMADO",
+      "home_abbr": "ARI",
+      "home_name": "Cardinals",
+      "away_abbr": "LV",
+      "away_name": "Raiders",
+      "home_elo": 1291.6,
+      "away_elo": 1372.6,
+      "home_qb": null,
+      "away_qb": null,
+      "home_qb_elo": null,
+      "away_qb_elo": null,
+      "qb_elo_diff": null,
+      "home_win_prob": 29.1,
+      "away_win_prob": 70.9,
+      "nfelo_home_prob": null,
+      "consensus": "UNANIME",
+      "consensus_picks": {
+        "model": "AWAY",
+        "vegas": "AWAY",
+        "nfelo": null
+      },
+      "predicted_winner_abbr": "LV",
+      "predicted_winner_name": "Raiders",
+      "predicted_margin_home": -4.7,
+      "projected_score": {
+        "home": 21,
+        "away": 26
+      },
+      "projected_diff": 5,
+      "margin_tiebreaker": {
+        "prob_over_6": 62.7,
+        "prob_6_or_less": 37.3,
+        "recommendation": "MAS_DE_6"
+      },
+      "actual_score": null,
+      "actual_margin_home": null,
+      "model_hit_winner": null,
+      "model_hit_margin_6": null,
+      "confidence": "SEGURO",
+      "upset_alert": false,
+      "vegas_spread_home": -5.5,
+      "injuries": {
+        "home": [],
+        "away": []
+      },
+      "weather": {
+        "roof": "outdoors",
+        "summary": "14.2°C · Viento 5.0 km/h · Precip 0%",
+        "temp_c": 14.2,
+        "wind_kmh": 5.0,
+        "precip_prob_pct": 0,
+        "weather_impact": "BAJO"
+      },
+      "weather_impact": "BAJO",
+      "factors": [
+        {
+          "label": "Ataque Aéreo (EPA)",
+          "points": 0.19
+        },
+        {
+          "label": "Ataque Terrestre (EPA)",
+          "points": -0.28
+        },
+        {
+          "label": "Defensiva Total (EPA)",
+          "points": -0.37
+        },
+        {
+          "label": "Fuerza Elo y Consistencia",
+          "points": 0.09
+        },
+        {
+          "label": "Localía y Descanso",
+          "points": 2.11
+        },
+        {
+          "label": "Mercado Vegas",
+          "points": -6.93
+        },
+        {
+          "label": "Ventaja QB Elo",
+          "points": 0.02
+        }
+      ]
+    },
+    {
+      "game_id": "2026_17_DET_CHI",
+      "gameday": "2027-01-03",
+      "gametime": "16:25",
+      "status": "PROGRAMADO",
+      "home_abbr": "CHI",
+      "home_name": "Bears",
+      "away_abbr": "DET",
+      "away_name": "Lions",
+      "home_elo": 1668.1,
+      "away_elo": 1649.9,
+      "home_qb": null,
+      "away_qb": null,
+      "home_qb_elo": null,
+      "away_qb_elo": null,
+      "qb_elo_diff": null,
+      "home_win_prob": 55.4,
+      "away_win_prob": 44.6,
+      "nfelo_home_prob": null,
+      "consensus": "MAYORIA",
+      "consensus_picks": {
+        "model": "HOME",
+        "vegas": null,
+        "nfelo": null
+      },
+      "predicted_winner_abbr": "CHI",
+      "predicted_winner_name": "Bears",
+      "predicted_margin_home": 2.95,
+      "projected_score": {
+        "home": 24,
+        "away": 21
+      },
+      "projected_diff": 3,
+      "margin_tiebreaker": {
+        "prob_over_6": 54.1,
+        "prob_6_or_less": 45.9,
+        "recommendation": "MAS_DE_6"
+      },
+      "actual_score": null,
+      "actual_margin_home": null,
+      "model_hit_winner": null,
+      "model_hit_margin_6": null,
+      "confidence": "VOLADO",
+      "upset_alert": false,
+      "vegas_spread_home": null,
+      "injuries": {
+        "home": [],
+        "away": []
+      },
+      "weather": {
+        "roof": "outdoors",
+        "summary": "10.1°C · Viento 20.5 km/h · Precip 7%",
+        "temp_c": 10.1,
+        "wind_kmh": 20.5,
+        "precip_prob_pct": 7,
+        "weather_impact": "MODERADO"
+      },
+      "weather_impact": "MODERADO",
+      "factors": [
+        {
+          "label": "Ataque Aéreo (EPA)",
+          "points": 0.1
+        },
+        {
+          "label": "Ataque Terrestre (EPA)",
+          "points": 0.19
+        },
+        {
+          "label": "Defensiva Total (EPA)",
+          "points": 0.31
+        },
+        {
+          "label": "Fuerza Elo y Consistencia",
+          "points": -0.33
+        },
+        {
+          "label": "Localía y Descanso",
+          "points": 2.98
+        },
+        {
+          "label": "Mercado Vegas",
+          "points": 0.95
+        },
+        {
+          "label": "Ventaja QB Elo",
+          "points": 0.02
+        }
+      ]
+    },
+    {
+      "game_id": "2026_17_PHI_SF",
+      "gameday": "2027-01-03",
+      "gametime": "16:25",
+      "status": "PROGRAMADO",
+      "home_abbr": "SF",
+      "home_name": "49ers",
+      "away_abbr": "PHI",
+      "away_name": "Eagles",
+      "home_elo": 1685.5,
+      "away_elo": 1349.9,
+      "home_qb": null,
+      "away_qb": null,
+      "home_qb_elo": null,
+      "away_qb_elo": null,
+      "qb_elo_diff": null,
+      "home_win_prob": 84.9,
+      "away_win_prob": 15.1,
+      "nfelo_home_prob": null,
+      "consensus": "UNANIME",
+      "consensus_picks": {
+        "model": "HOME",
+        "vegas": "HOME",
+        "nfelo": null
+      },
+      "predicted_winner_abbr": "SF",
+      "predicted_winner_name": "49ers",
+      "predicted_margin_home": 12.65,
+      "projected_score": {
+        "home": 27,
+        "away": 14
+      },
+      "projected_diff": 13,
+      "margin_tiebreaker": {
+        "prob_over_6": 76.7,
+        "prob_6_or_less": 23.3,
+        "recommendation": "MAS_DE_6"
+      },
+      "actual_score": null,
+      "actual_margin_home": null,
+      "model_hit_winner": null,
+      "model_hit_margin_6": null,
+      "confidence": "SEGURO",
+      "upset_alert": false,
+      "vegas_spread_home": 17.5,
+      "injuries": {
+        "home": [],
+        "away": []
+      },
+      "weather": {
+        "roof": "outdoors",
+        "summary": "10.8°C · Viento 14.8 km/h · Precip 77%",
+        "temp_c": 10.8,
+        "wind_kmh": 14.8,
+        "precip_prob_pct": 77,
+        "weather_impact": "ALTO"
+      },
+      "weather_impact": "ALTO",
+      "factors": [
+        {
+          "label": "Ataque Aéreo (EPA)",
+          "points": -0.21
+        },
+        {
+          "label": "Ataque Terrestre (EPA)",
+          "points": 0.17
+        },
+        {
+          "label": "Defensiva Total (EPA)",
+          "points": 0.87
+        },
+        {
+          "label": "Fuerza Elo y Consistencia",
+          "points": -1.1
+        },
+        {
+          "label": "Localía y Descanso",
+          "points": 1.24
+        },
+        {
+          "label": "Mercado Vegas",
+          "points": 15.64
+        },
+        {
+          "label": "Ventaja QB Elo",
+          "points": 0.02
+        }
+      ]
+    },
+    {
+      "game_id": "2026_17_DEN_NE",
+      "gameday": "2027-01-03",
+      "gametime": "20:20",
+      "status": "PROGRAMADO",
+      "home_abbr": "NE",
+      "home_name": "Patriots",
+      "away_abbr": "DEN",
+      "away_name": "Broncos",
+      "home_elo": 1530.0,
+      "away_elo": 1612.8,
+      "home_qb": null,
+      "away_qb": null,
+      "home_qb_elo": null,
+      "away_qb_elo": null,
+      "qb_elo_diff": null,
+      "home_win_prob": 29.4,
+      "away_win_prob": 70.6,
+      "nfelo_home_prob": null,
+      "consensus": "UNANIME",
+      "consensus_picks": {
+        "model": "AWAY",
+        "vegas": "AWAY",
+        "nfelo": null
+      },
+      "predicted_winner_abbr": "DEN",
+      "predicted_winner_name": "Broncos",
+      "predicted_margin_home": -4.27,
+      "projected_score": {
+        "home": 17,
+        "away": 21
+      },
+      "projected_diff": 4,
+      "margin_tiebreaker": {
+        "prob_over_6": 58.7,
+        "prob_6_or_less": 41.3,
+        "recommendation": "MAS_DE_6"
+      },
+      "actual_score": null,
+      "actual_margin_home": null,
+      "model_hit_winner": null,
+      "model_hit_margin_6": null,
+      "confidence": "SEGURO",
+      "upset_alert": false,
+      "vegas_spread_home": -3.0,
+      "injuries": {
+        "home": [],
+        "away": []
+      },
+      "weather": {
+        "roof": "outdoors",
+        "summary": "-1.7°C · Viento 9.8 km/h · Precip 6%",
+        "temp_c": -1.7,
+        "wind_kmh": 9.8,
+        "precip_prob_pct": 6,
+        "weather_impact": "MODERADO"
+      },
+      "weather_impact": "MODERADO",
+      "factors": [
+        {
+          "label": "Ataque Aéreo (EPA)",
+          "points": 0.18
+        },
+        {
+          "label": "Ataque Terrestre (EPA)",
+          "points": -0.27
+        },
+        {
+          "label": "Defensiva Total (EPA)",
+          "points": 0.1
+        },
+        {
+          "label": "Fuerza Elo y Consistencia",
+          "points": 0.84
+        },
+        {
+          "label": "Localía y Descanso",
+          "points": 1.53
+        },
+        {
+          "label": "Mercado Vegas",
+          "points": -4.48
+        },
+        {
+          "label": "Ventaja QB Elo",
+          "points": 0.02
+        }
+      ]
+    },
+    {
+      "game_id": "2026_17_HOU_GB",
+      "gameday": "2027-01-04",
+      "gametime": "20:15",
+      "status": "PROGRAMADO",
+      "home_abbr": "GB",
+      "home_name": "Packers",
+      "away_abbr": "HOU",
+      "away_name": "Texans",
+      "home_elo": 1538.0,
+      "away_elo": 1514.1,
+      "home_qb": null,
+      "away_qb": null,
+      "home_qb_elo": null,
+      "away_qb_elo": null,
+      "qb_elo_diff": null,
+      "home_win_prob": 60.8,
+      "away_win_prob": 39.2,
+      "nfelo_home_prob": null,
+      "consensus": "UNANIME",
+      "consensus_picks": {
+        "model": "HOME",
+        "vegas": "HOME",
+        "nfelo": null
+      },
+      "predicted_winner_abbr": "GB",
+      "predicted_winner_name": "Packers",
+      "predicted_margin_home": 3.63,
+      "projected_score": {
+        "home": 23,
+        "away": 20
+      },
+      "projected_diff": 3,
+      "margin_tiebreaker": {
+        "prob_over_6": 56.7,
+        "prob_6_or_less": 43.3,
+        "recommendation": "MAS_DE_6"
+      },
+      "actual_score": null,
+      "actual_margin_home": null,
+      "model_hit_winner": null,
+      "model_hit_margin_6": null,
+      "confidence": "VENTAJA",
+      "upset_alert": false,
+      "vegas_spread_home": 3.5,
+      "injuries": {
+        "home": [],
+        "away": []
+      },
+      "weather": {
+        "roof": "outdoors",
+        "summary": "5.4°C · Viento 21.1 km/h · Precip 43%",
+        "temp_c": 5.4,
+        "wind_kmh": 21.1,
+        "precip_prob_pct": 43,
+        "weather_impact": "MODERADO"
+      },
+      "weather_impact": "MODERADO",
+      "factors": [
+        {
+          "label": "Ataque Aéreo (EPA)",
+          "points": -0.15
+        },
+        {
+          "label": "Ataque Terrestre (EPA)",
+          "points": 0.45
+        },
+        {
+          "label": "Defensiva Total (EPA)",
+          "points": -0.42
+        },
+        {
+          "label": "Fuerza Elo y Consistencia",
+          "points": -0.2
+        },
+        {
+          "label": "Localía y Descanso",
+          "points": 1.82
+        },
+        {
+          "label": "Mercado Vegas",
+          "points": 1.9
+        },
+        {
+          "label": "Ventaja QB Elo",
+          "points": 0.02
         }
       ]
     }
