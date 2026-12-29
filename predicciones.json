@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-29T04:40:11.798467+00:00",
+  "updated_at": "2026-12-29T14:43:48.958585+00:00",
   "season": 2026,
   "week": 17,
   "simulations_per_game": 10000,
@@ -175,12 +175,12 @@
       "qb_elo_diff": null,
       "home_win_prob": 68.5,
       "away_win_prob": 31.5,
-      "nfelo_home_prob": null,
+      "nfelo_home_prob": 72.6,
       "consensus": "UNANIME",
       "consensus_picks": {
         "model": "HOME",
         "vegas": "HOME",
-        "nfelo": null
+        "nfelo": "HOME"
       },
       "predicted_winner_abbr": "CIN",
       "predicted_winner_name": "Bengals",
@@ -208,9 +208,9 @@
       },
       "weather": {
         "roof": "outdoors",
-        "summary": "1.8°C · Viento 7.2 km/h · Precip 0%",
-        "temp_c": 1.8,
-        "wind_kmh": 7.2,
+        "summary": "1.4°C · Viento 7.0 km/h · Precip 0%",
+        "temp_c": 1.4,
+        "wind_kmh": 7.0,
         "precip_prob_pct": 0,
         "weather_impact": "MODERADO"
       },
@@ -264,12 +264,12 @@
       "qb_elo_diff": null,
       "home_win_prob": 74.9,
       "away_win_prob": 25.1,
-      "nfelo_home_prob": null,
+      "nfelo_home_prob": 74.5,
       "consensus": "UNANIME",
       "consensus_picks": {
         "model": "HOME",
         "vegas": "HOME",
-        "nfelo": null
+        "nfelo": "HOME"
       },
       "predicted_winner_abbr": "JAX",
       "predicted_winner_name": "Jaguars",
@@ -297,10 +297,10 @@
       },
       "weather": {
         "roof": "outdoors",
-        "summary": "19.0°C · Viento 4.9 km/h · Precip 3%",
-        "temp_c": 19.0,
-        "wind_kmh": 4.9,
-        "precip_prob_pct": 3,
+        "summary": "19.5°C · Viento 6.1 km/h · Precip 4%",
+        "temp_c": 19.5,
+        "wind_kmh": 6.1,
+        "precip_prob_pct": 4,
         "weather_impact": "BAJO"
       },
       "weather_impact": "BAJO",
@@ -353,12 +353,12 @@
       "qb_elo_diff": null,
       "home_win_prob": 20.8,
       "away_win_prob": 79.2,
-      "nfelo_home_prob": null,
+      "nfelo_home_prob": 25.5,
       "consensus": "UNANIME",
       "consensus_picks": {
         "model": "AWAY",
         "vegas": "AWAY",
-        "nfelo": null
+        "nfelo": "AWAY"
       },
       "predicted_winner_abbr": "KC",
       "predicted_winner_name": "Chiefs",
@@ -442,12 +442,12 @@
       "qb_elo_diff": null,
       "home_win_prob": 37.0,
       "away_win_prob": 63.0,
-      "nfelo_home_prob": null,
+      "nfelo_home_prob": 38.7,
       "consensus": "UNANIME",
       "consensus_picks": {
         "model": "AWAY",
         "vegas": "AWAY",
-        "nfelo": null
+        "nfelo": "AWAY"
       },
       "predicted_winner_abbr": "NO",
       "predicted_winner_name": "Saints",
@@ -475,9 +475,9 @@
       },
       "weather": {
         "roof": "outdoors",
-        "summary": "15.4°C · Viento 12.2 km/h · Precip 0%",
-        "temp_c": 15.4,
-        "wind_kmh": 12.2,
+        "summary": "13.0°C · Viento 4.4 km/h · Precip 0%",
+        "temp_c": 13.0,
+        "wind_kmh": 4.4,
         "precip_prob_pct": 0,
         "weather_impact": "BAJO"
       },
@@ -531,12 +531,12 @@
       "qb_elo_diff": null,
       "home_win_prob": 33.1,
       "away_win_prob": 66.9,
-      "nfelo_home_prob": null,
+      "nfelo_home_prob": 38.7,
       "consensus": "UNANIME",
       "consensus_picks": {
         "model": "AWAY",
         "vegas": "AWAY",
-        "nfelo": null
+        "nfelo": "AWAY"
       },
       "predicted_winner_abbr": "SEA",
       "predicted_winner_name": "Seahawks",
@@ -564,9 +564,9 @@
       },
       "weather": {
         "roof": "outdoors",
-        "summary": "8.3°C · Viento 7.1 km/h · Precip 0%",
-        "temp_c": 8.3,
-        "wind_kmh": 7.1,
+        "summary": "14.4°C · Viento 5.9 km/h · Precip 0%",
+        "temp_c": 14.4,
+        "wind_kmh": 5.9,
         "precip_prob_pct": 0,
         "weather_impact": "BAJO"
       },
@@ -620,12 +620,12 @@
       "qb_elo_diff": null,
       "home_win_prob": 50.9,
       "away_win_prob": 49.1,
-      "nfelo_home_prob": null,
+      "nfelo_home_prob": 66.6,
       "consensus": "UNANIME",
       "consensus_picks": {
         "model": "HOME",
         "vegas": "HOME",
-        "nfelo": null
+        "nfelo": "HOME"
       },
       "predicted_winner_abbr": "CLE",
       "predicted_winner_name": "Browns",
@@ -653,10 +653,10 @@
       },
       "weather": {
         "roof": "outdoors",
-        "summary": "6.3°C · Viento 10.2 km/h · Precip 1%",
-        "temp_c": 6.3,
-        "wind_kmh": 10.2,
-        "precip_prob_pct": 1,
+        "summary": "4.6°C · Viento 9.4 km/h · Precip 0%",
+        "temp_c": 4.6,
+        "wind_kmh": 9.4,
+        "precip_prob_pct": 0,
         "weather_impact": "BAJO"
       },
       "weather_impact": "BAJO",
@@ -707,26 +707,26 @@
       "home_qb_elo": null,
       "away_qb_elo": null,
       "qb_elo_diff": null,
-      "home_win_prob": 44.6,
-      "away_win_prob": 55.4,
-      "nfelo_home_prob": null,
-      "consensus": "MAYORIA",
+      "home_win_prob": 53.2,
+      "away_win_prob": 46.8,
+      "nfelo_home_prob": 53.3,
+      "consensus": "UNANIME",
       "consensus_picks": {
-        "model": "AWAY",
-        "vegas": null,
-        "nfelo": null
+        "model": "HOME",
+        "vegas": "HOME",
+        "nfelo": "HOME"
       },
-      "predicted_winner_abbr": "NYG",
-      "predicted_winner_name": "Giants",
-      "predicted_margin_home": -0.36,
+      "predicted_winner_abbr": "DAL",
+      "predicted_winner_name": "Cowboys",
+      "predicted_margin_home": 2.42,
       "projected_score": {
-        "home": 22,
-        "away": 23
+        "home": 28,
+        "away": 25
       },
-      "projected_diff": 1,
+      "projected_diff": 3,
       "margin_tiebreaker": {
-        "prob_over_6": 56.9,
-        "prob_6_or_less": 43.1,
+        "prob_over_6": 56.4,
+        "prob_6_or_less": 43.6,
         "recommendation": "MAS_DE_6"
       },
       "actual_score": null,
@@ -735,36 +735,36 @@
       "model_hit_margin_6": null,
       "confidence": "VOLADO",
       "upset_alert": false,
-      "vegas_spread_home": null,
+      "vegas_spread_home": 3.0,
       "injuries": {
         "home": [],
         "away": []
       },
       "weather": {
         "roof": "outdoors",
-        "summary": "19.6°C · Viento 25.6 km/h · Precip 44%",
-        "temp_c": 19.6,
-        "wind_kmh": 25.6,
-        "precip_prob_pct": 44,
-        "weather_impact": "ALTO"
+        "summary": "19.3°C · Viento 21.8 km/h · Precip 50%",
+        "temp_c": 19.3,
+        "wind_kmh": 21.8,
+        "precip_prob_pct": 50,
+        "weather_impact": "MODERADO"
       },
-      "weather_impact": "ALTO",
+      "weather_impact": "MODERADO",
       "factors": [
         {
           "label": "Ataque Aéreo (EPA)",
-          "points": 0.01
+          "points": -0.04
         },
         {
           "label": "Ataque Terrestre (EPA)",
-          "points": 0.11
+          "points": 0.47
         },
         {
           "label": "Defensiva Total (EPA)",
-          "points": -1.29
+          "points": -1.69
         },
         {
           "label": "Fuerza Elo y Consistencia",
-          "points": 0.06
+          "points": -0.01
         },
         {
           "label": "Localía y Descanso",
@@ -772,7 +772,7 @@
         },
         {
           "label": "Mercado Vegas",
-          "points": -2.2
+          "points": 1.41
         },
         {
           "label": "Ventaja QB Elo",
@@ -796,26 +796,26 @@
       "home_qb_elo": null,
       "away_qb_elo": null,
       "qb_elo_diff": null,
-      "home_win_prob": 10.3,
-      "away_win_prob": 89.7,
-      "nfelo_home_prob": null,
+      "home_win_prob": 9.3,
+      "away_win_prob": 90.7,
+      "nfelo_home_prob": 8.6,
       "consensus": "UNANIME",
       "consensus_picks": {
         "model": "AWAY",
         "vegas": "AWAY",
-        "nfelo": null
+        "nfelo": "AWAY"
       },
       "predicted_winner_abbr": "BUF",
       "predicted_winner_name": "Bills",
-      "predicted_margin_home": -12.83,
+      "predicted_margin_home": -13.37,
       "projected_score": {
-        "home": 15,
+        "home": 14,
         "away": 28
       },
-      "projected_diff": 13,
+      "projected_diff": 14,
       "margin_tiebreaker": {
-        "prob_over_6": 79.7,
-        "prob_6_or_less": 20.3,
+        "prob_over_6": 81.1,
+        "prob_6_or_less": 18.9,
         "recommendation": "MAS_DE_6"
       },
       "actual_score": null,
@@ -824,16 +824,16 @@
       "model_hit_margin_6": null,
       "confidence": "SEGURO",
       "upset_alert": false,
-      "vegas_spread_home": -16.5,
+      "vegas_spread_home": -17.5,
       "injuries": {
         "home": [],
         "away": []
       },
       "weather": {
         "roof": "outdoors",
-        "summary": "23.9°C · Viento 23.1 km/h · Precip 3%",
-        "temp_c": 23.9,
-        "wind_kmh": 23.1,
+        "summary": "24.0°C · Viento 16.9 km/h · Precip 3%",
+        "temp_c": 24.0,
+        "wind_kmh": 16.9,
         "precip_prob_pct": 3,
         "weather_impact": "MODERADO"
       },
@@ -861,7 +861,7 @@
         },
         {
           "label": "Mercado Vegas",
-          "points": -17.73
+          "points": -18.71
         },
         {
           "label": "Ventaja QB Elo",
@@ -887,12 +887,12 @@
       "qb_elo_diff": null,
       "home_win_prob": 30.8,
       "away_win_prob": 69.2,
-      "nfelo_home_prob": null,
+      "nfelo_home_prob": 41.0,
       "consensus": "UNANIME",
       "consensus_picks": {
         "model": "AWAY",
         "vegas": "AWAY",
-        "nfelo": null
+        "nfelo": "AWAY"
       },
       "predicted_winner_abbr": "MIN",
       "predicted_winner_name": "Vikings",
@@ -903,8 +903,8 @@
       },
       "projected_diff": 3,
       "margin_tiebreaker": {
-        "prob_over_6": 55.9,
-        "prob_6_or_less": 44.1,
+        "prob_over_6": 56.4,
+        "prob_6_or_less": 43.6,
         "recommendation": "MAS_DE_6"
       },
       "actual_score": null,
@@ -920,13 +920,13 @@
       },
       "weather": {
         "roof": "outdoors",
-        "summary": "4.7°C · Viento 8.4 km/h · Precip 8%",
-        "temp_c": 4.7,
-        "wind_kmh": 8.4,
-        "precip_prob_pct": 8,
-        "weather_impact": "BAJO"
+        "summary": "5.4°C · Viento 15.0 km/h · Precip 9%",
+        "temp_c": 5.4,
+        "wind_kmh": 15.0,
+        "precip_prob_pct": 9,
+        "weather_impact": "MODERADO"
       },
-      "weather_impact": "BAJO",
+      "weather_impact": "MODERADO",
       "factors": [
         {
           "label": "Ataque Aéreo (EPA)",
@@ -974,14 +974,14 @@
       "home_qb_elo": null,
       "away_qb_elo": null,
       "qb_elo_diff": null,
-      "home_win_prob": 31.8,
-      "away_win_prob": 68.2,
-      "nfelo_home_prob": null,
+      "home_win_prob": 31.3,
+      "away_win_prob": 68.7,
+      "nfelo_home_prob": 36.9,
       "consensus": "UNANIME",
       "consensus_picks": {
         "model": "AWAY",
         "vegas": "AWAY",
-        "nfelo": null
+        "nfelo": "AWAY"
       },
       "predicted_winner_abbr": "LA",
       "predicted_winner_name": "Rams",
@@ -992,8 +992,8 @@
       },
       "projected_diff": 3,
       "margin_tiebreaker": {
-        "prob_over_6": 56.1,
-        "prob_6_or_less": 43.9,
+        "prob_over_6": 55.6,
+        "prob_6_or_less": 44.4,
         "recommendation": "MAS_DE_6"
       },
       "actual_score": null,
@@ -1009,13 +1009,13 @@
       },
       "weather": {
         "roof": "outdoors",
-        "summary": "21.1°C · Viento 16.2 km/h · Precip 0%",
-        "temp_c": 21.1,
-        "wind_kmh": 16.2,
+        "summary": "21.2°C · Viento 7.1 km/h · Precip 0%",
+        "temp_c": 21.2,
+        "wind_kmh": 7.1,
         "precip_prob_pct": 0,
-        "weather_impact": "MODERADO"
+        "weather_impact": "BAJO"
       },
-      "weather_impact": "MODERADO",
+      "weather_impact": "BAJO",
       "factors": [
         {
           "label": "Ataque Aéreo (EPA)",
@@ -1065,12 +1065,12 @@
       "qb_elo_diff": null,
       "home_win_prob": 42.7,
       "away_win_prob": 57.3,
-      "nfelo_home_prob": null,
+      "nfelo_home_prob": 36.4,
       "consensus": "UNANIME",
       "consensus_picks": {
         "model": "AWAY",
         "vegas": "AWAY",
-        "nfelo": null
+        "nfelo": "AWAY"
       },
       "predicted_winner_abbr": "PIT",
       "predicted_winner_name": "Steelers",
@@ -1098,10 +1098,10 @@
       },
       "weather": {
         "roof": "outdoors",
-        "summary": "15.6°C · Viento 12.4 km/h · Precip 1%",
-        "temp_c": 15.6,
-        "wind_kmh": 12.4,
-        "precip_prob_pct": 1,
+        "summary": "15.1°C · Viento 4.9 km/h · Precip 5%",
+        "temp_c": 15.1,
+        "wind_kmh": 4.9,
+        "precip_prob_pct": 5,
         "weather_impact": "BAJO"
       },
       "weather_impact": "BAJO",
@@ -1154,12 +1154,12 @@
       "qb_elo_diff": null,
       "home_win_prob": 29.1,
       "away_win_prob": 70.9,
-      "nfelo_home_prob": null,
+      "nfelo_home_prob": 31.6,
       "consensus": "UNANIME",
       "consensus_picks": {
         "model": "AWAY",
         "vegas": "AWAY",
-        "nfelo": null
+        "nfelo": "AWAY"
       },
       "predicted_winner_abbr": "LV",
       "predicted_winner_name": "Raiders",
@@ -1187,9 +1187,9 @@
       },
       "weather": {
         "roof": "outdoors",
-        "summary": "14.2°C · Viento 5.0 km/h · Precip 0%",
-        "temp_c": 14.2,
-        "wind_kmh": 5.0,
+        "summary": "15.9°C · Viento 2.8 km/h · Precip 0%",
+        "temp_c": 15.9,
+        "wind_kmh": 2.8,
         "precip_prob_pct": 0,
         "weather_impact": "BAJO"
       },
@@ -1241,64 +1241,64 @@
       "home_qb_elo": null,
       "away_qb_elo": null,
       "qb_elo_diff": null,
-      "home_win_prob": 55.4,
-      "away_win_prob": 44.6,
-      "nfelo_home_prob": null,
-      "consensus": "MAYORIA",
+      "home_win_prob": 63.7,
+      "away_win_prob": 36.3,
+      "nfelo_home_prob": 59.3,
+      "consensus": "UNANIME",
       "consensus_picks": {
         "model": "HOME",
-        "vegas": null,
-        "nfelo": null
+        "vegas": "HOME",
+        "nfelo": "HOME"
       },
       "predicted_winner_abbr": "CHI",
       "predicted_winner_name": "Bears",
-      "predicted_margin_home": 2.95,
+      "predicted_margin_home": 4.5,
       "projected_score": {
-        "home": 24,
-        "away": 21
+        "home": 28,
+        "away": 23
       },
-      "projected_diff": 3,
+      "projected_diff": 5,
       "margin_tiebreaker": {
-        "prob_over_6": 54.1,
-        "prob_6_or_less": 45.9,
+        "prob_over_6": 59.6,
+        "prob_6_or_less": 40.4,
         "recommendation": "MAS_DE_6"
       },
       "actual_score": null,
       "actual_margin_home": null,
       "model_hit_winner": null,
       "model_hit_margin_6": null,
-      "confidence": "VOLADO",
+      "confidence": "VENTAJA",
       "upset_alert": false,
-      "vegas_spread_home": null,
+      "vegas_spread_home": 4.5,
       "injuries": {
         "home": [],
         "away": []
       },
       "weather": {
         "roof": "outdoors",
-        "summary": "10.1°C · Viento 20.5 km/h · Precip 7%",
-        "temp_c": 10.1,
-        "wind_kmh": 20.5,
-        "precip_prob_pct": 7,
+        "summary": "5.1°C · Viento 16.9 km/h · Precip 6%",
+        "temp_c": 5.1,
+        "wind_kmh": 16.9,
+        "precip_prob_pct": 6,
         "weather_impact": "MODERADO"
       },
       "weather_impact": "MODERADO",
       "factors": [
         {
           "label": "Ataque Aéreo (EPA)",
-          "points": 0.1
+          "points": 0.08
         },
         {
           "label": "Ataque Terrestre (EPA)",
-          "points": 0.19
+          "points": 0.46
         },
         {
           "label": "Defensiva Total (EPA)",
-          "points": 0.31
+          "points": -0.4
         },
         {
           "label": "Fuerza Elo y Consistencia",
-          "points": -0.33
+          "points": -0.16
         },
         {
           "label": "Localía y Descanso",
@@ -1306,7 +1306,7 @@
         },
         {
           "label": "Mercado Vegas",
-          "points": 0.95
+          "points": 2.88
         },
         {
           "label": "Ventaja QB Elo",
@@ -1332,12 +1332,12 @@
       "qb_elo_diff": null,
       "home_win_prob": 84.9,
       "away_win_prob": 15.1,
-      "nfelo_home_prob": null,
+      "nfelo_home_prob": 91.3,
       "consensus": "UNANIME",
       "consensus_picks": {
         "model": "HOME",
         "vegas": "HOME",
-        "nfelo": null
+        "nfelo": "HOME"
       },
       "predicted_winner_abbr": "SF",
       "predicted_winner_name": "49ers",
@@ -1365,10 +1365,10 @@
       },
       "weather": {
         "roof": "outdoors",
-        "summary": "10.8°C · Viento 14.8 km/h · Precip 77%",
-        "temp_c": 10.8,
-        "wind_kmh": 14.8,
-        "precip_prob_pct": 77,
+        "summary": "10.5°C · Viento 21.2 km/h · Precip 89%",
+        "temp_c": 10.5,
+        "wind_kmh": 21.2,
+        "precip_prob_pct": 89,
         "weather_impact": "ALTO"
       },
       "weather_impact": "ALTO",
@@ -1421,12 +1421,12 @@
       "qb_elo_diff": null,
       "home_win_prob": 29.4,
       "away_win_prob": 70.6,
-      "nfelo_home_prob": null,
+      "nfelo_home_prob": 46.7,
       "consensus": "UNANIME",
       "consensus_picks": {
         "model": "AWAY",
         "vegas": "AWAY",
-        "nfelo": null
+        "nfelo": "AWAY"
       },
       "predicted_winner_abbr": "DEN",
       "predicted_winner_name": "Broncos",
@@ -1454,10 +1454,10 @@
       },
       "weather": {
         "roof": "outdoors",
-        "summary": "-1.7°C · Viento 9.8 km/h · Precip 6%",
-        "temp_c": -1.7,
-        "wind_kmh": 9.8,
-        "precip_prob_pct": 6,
+        "summary": "-2.2°C · Viento 11.6 km/h · Precip 7%",
+        "temp_c": -2.2,
+        "wind_kmh": 11.6,
+        "precip_prob_pct": 7,
         "weather_impact": "MODERADO"
       },
       "weather_impact": "MODERADO",
@@ -1510,12 +1510,12 @@
       "qb_elo_diff": null,
       "home_win_prob": 60.8,
       "away_win_prob": 39.2,
-      "nfelo_home_prob": null,
+      "nfelo_home_prob": 63.1,
       "consensus": "UNANIME",
       "consensus_picks": {
         "model": "HOME",
         "vegas": "HOME",
-        "nfelo": null
+        "nfelo": "HOME"
       },
       "predicted_winner_abbr": "GB",
       "predicted_winner_name": "Packers",
@@ -1543,13 +1543,13 @@
       },
       "weather": {
         "roof": "outdoors",
-        "summary": "5.4°C · Viento 21.1 km/h · Precip 43%",
-        "temp_c": 5.4,
-        "wind_kmh": 21.1,
-        "precip_prob_pct": 43,
-        "weather_impact": "MODERADO"
+        "summary": "0.4°C · Viento 26.0 km/h · Precip 41%",
+        "temp_c": 0.4,
+        "wind_kmh": 26.0,
+        "precip_prob_pct": 41,
+        "weather_impact": "ALTO"
       },
-      "weather_impact": "MODERADO",
+      "weather_impact": "ALTO",
       "factors": [
         {
           "label": "Ataque Aéreo (EPA)",
