@@ -21,7 +21,7 @@ jobs:
           python-version: '3.11'
 
       - name: Instalar librerias de ciencia de datos
-        run: pip install pandas numpy pyarrow scikit-learn xgboost requests
+        run: pip install pandas numpy pyarrow scikit-learn scipy xgboost requests
 
       - name: Ejecutar modelo NFL y Monte Carlo
         run: python modelo_nfl.py
