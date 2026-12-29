@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-29T04:19:15.693121+00:00",
+  "updated_at": "2026-12-29T04:27:25.430708+00:00",
   "season": 2026,
   "week": 16,
   "simulations_per_game": 10000,
@@ -11,18 +11,151 @@
     "brier_score_before": 0.21067,
     "brier_score_after": 0.20792,
     "calibration_method": "platt_sigmoid",
-    "qb_elo_in_ensemble": true
+    "qb_elo_in_ensemble": true,
+    "margin_6_acc_normal_pct": 57.5,
+    "margin_6_acc_empirical_pct": 57.5
   },
   "season_record": {
     "season": 2026,
     "season_correct": 162,
     "season_total": 239,
     "season_accuracy_pct": 67.8,
+    "season_correct_margin_6": 140,
     "last_completed_week": 15,
     "last_week_correct": 9,
     "last_week_total": 16,
     "last_week_accuracy_pct": 56.2
   },
+  "season_history": [
+    {
+      "week": 1,
+      "games_played": 16,
+      "correct_winners": 12,
+      "accuracy_pct": 75.0,
+      "correct_margin_6": 11,
+      "mae_pts": 11.1
+    },
+    {
+      "week": 2,
+      "games_played": 16,
+      "correct_winners": 10,
+      "accuracy_pct": 62.5,
+      "correct_margin_6": 11,
+      "mae_pts": 12.36
+    },
+    {
+      "week": 3,
+      "games_played": 16,
+      "correct_winners": 9,
+      "accuracy_pct": 56.2,
+      "correct_margin_6": 8,
+      "mae_pts": 8.56
+    },
+    {
+      "week": 4,
+      "games_played": 16,
+      "correct_winners": 9,
+      "accuracy_pct": 56.2,
+      "correct_margin_6": 6,
+      "mae_pts": 7.71
+    },
+    {
+      "week": 5,
+      "games_played": 15,
+      "correct_winners": 10,
+      "accuracy_pct": 66.7,
+      "correct_margin_6": 9,
+      "mae_pts": 10.65
+    },
+    {
+      "week": 6,
+      "games_played": 14,
+      "correct_winners": 9,
+      "accuracy_pct": 64.3,
+      "correct_margin_6": 7,
+      "mae_pts": 6.87
+    },
+    {
+      "week": 7,
+      "games_played": 14,
+      "correct_winners": 10,
+      "accuracy_pct": 71.4,
+      "correct_margin_6": 7,
+      "mae_pts": 10.49
+    },
+    {
+      "week": 8,
+      "games_played": 14,
+      "correct_winners": 11,
+      "accuracy_pct": 78.6,
+      "correct_margin_6": 9,
+      "mae_pts": 10.43
+    },
+    {
+      "week": 9,
+      "games_played": 15,
+      "correct_winners": 14,
+      "accuracy_pct": 93.3,
+      "correct_margin_6": 11,
+      "mae_pts": 8.98
+    },
+    {
+      "week": 10,
+      "games_played": 14,
+      "correct_winners": 9,
+      "accuracy_pct": 64.3,
+      "correct_margin_6": 8,
+      "mae_pts": 10.97
+    },
+    {
+      "week": 11,
+      "games_played": 13,
+      "correct_winners": 9,
+      "accuracy_pct": 69.2,
+      "correct_margin_6": 8,
+      "mae_pts": 7.21
+    },
+    {
+      "week": 12,
+      "games_played": 16,
+      "correct_winners": 10,
+      "accuracy_pct": 62.5,
+      "correct_margin_6": 9,
+      "mae_pts": 8.19
+    },
+    {
+      "week": 13,
+      "games_played": 14,
+      "correct_winners": 8,
+      "accuracy_pct": 57.1,
+      "correct_margin_6": 11,
+      "mae_pts": 9.54
+    },
+    {
+      "week": 14,
+      "games_played": 15,
+      "correct_winners": 10,
+      "accuracy_pct": 66.7,
+      "correct_margin_6": 9,
+      "mae_pts": 10.15
+    },
+    {
+      "week": 15,
+      "games_played": 16,
+      "correct_winners": 9,
+      "accuracy_pct": 56.2,
+      "correct_margin_6": 8,
+      "mae_pts": 8.34
+    },
+    {
+      "week": 16,
+      "games_played": 15,
+      "correct_winners": 13,
+      "accuracy_pct": 86.7,
+      "correct_margin_6": 8,
+      "mae_pts": 8.19
+    }
+  ],
   "games": [
     {
       "game_id": "2026_16_HOU_PHI",
@@ -53,14 +186,22 @@
       "predicted_winner_name": "Texans",
       "predicted_margin_home": -6.51,
       "projected_score": {
-        "home": 14.5,
-        "away": 21.0
+        "home": 14,
+        "away": 21
       },
+      "projected_diff": 7,
       "margin_tiebreaker": {
-        "prob_over_6": 63.9,
-        "prob_6_or_less": 36.1,
+        "prob_over_6": 63.3,
+        "prob_6_or_less": 36.7,
         "recommendation": "MAS_DE_6"
       },
+      "actual_score": {
+        "home": 13,
+        "away": 17
+      },
+      "actual_margin_home": -4,
+      "model_hit_winner": true,
+      "model_hit_margin_6": false,
       "confidence": "SEGURO",
       "upset_alert": false,
       "vegas_spread_home": -6.5,
@@ -184,14 +325,22 @@
       "predicted_winner_name": "Bears",
       "predicted_margin_home": 5.13,
       "projected_score": {
-        "home": 26.3,
-        "away": 21.2
+        "home": 27,
+        "away": 21
       },
+      "projected_diff": 6,
       "margin_tiebreaker": {
-        "prob_over_6": 62.2,
-        "prob_6_or_less": 37.8,
+        "prob_over_6": 59.2,
+        "prob_6_or_less": 40.8,
         "recommendation": "MAS_DE_6"
       },
+      "actual_score": {
+        "home": 21,
+        "away": 19
+      },
+      "actual_margin_home": 2,
+      "model_hit_winner": true,
+      "model_hit_margin_6": false,
       "confidence": "VENTAJA",
       "upset_alert": false,
       "vegas_spread_home": 3.5,
@@ -305,14 +454,22 @@
       "predicted_winner_name": "Bills",
       "predicted_margin_home": -4.16,
       "projected_score": {
-        "home": 24.7,
-        "away": 28.8
+        "home": 24,
+        "away": 28
       },
+      "projected_diff": 4,
       "margin_tiebreaker": {
-        "prob_over_6": 61.5,
-        "prob_6_or_less": 38.5,
+        "prob_over_6": 61.3,
+        "prob_6_or_less": 38.7,
         "recommendation": "MAS_DE_6"
       },
+      "actual_score": {
+        "home": 20,
+        "away": 24
+      },
+      "actual_margin_home": -4,
+      "model_hit_winner": true,
+      "model_hit_margin_6": false,
       "confidence": "VENTAJA",
       "upset_alert": false,
       "vegas_spread_home": -3.0,
@@ -426,14 +583,22 @@
       "predicted_winner_name": "Seahawks",
       "predicted_margin_home": 3.28,
       "projected_score": {
-        "home": 20.9,
-        "away": 17.6
+        "home": 20,
+        "away": 17
       },
+      "projected_diff": 3,
       "margin_tiebreaker": {
-        "prob_over_6": 60.3,
-        "prob_6_or_less": 39.7,
+        "prob_over_6": 53.7,
+        "prob_6_or_less": 46.3,
         "recommendation": "MAS_DE_6"
       },
+      "actual_score": {
+        "home": 20,
+        "away": 13
+      },
+      "actual_margin_home": 7,
+      "model_hit_winner": true,
+      "model_hit_margin_6": true,
       "confidence": "VOLADO",
       "upset_alert": false,
       "vegas_spread_home": 3.5,
@@ -547,14 +712,22 @@
       "predicted_winner_name": "Bengals",
       "predicted_margin_home": -8.25,
       "projected_score": {
-        "home": 22.6,
-        "away": 30.9
+        "home": 23,
+        "away": 31
       },
+      "projected_diff": 8,
       "margin_tiebreaker": {
-        "prob_over_6": 67.0,
-        "prob_6_or_less": 33.0,
+        "prob_over_6": 68.0,
+        "prob_6_or_less": 32.0,
         "recommendation": "MAS_DE_6"
       },
+      "actual_score": {
+        "home": 23,
+        "away": 41
+      },
+      "actual_margin_home": -18,
+      "model_hit_winner": true,
+      "model_hit_margin_6": true,
       "confidence": "SEGURO",
       "upset_alert": false,
       "vegas_spread_home": -9.5,
@@ -663,14 +836,22 @@
       "predicted_winner_name": "Vikings",
       "predicted_margin_home": 6.23,
       "projected_score": {
-        "home": 23.9,
-        "away": 17.6
+        "home": 24,
+        "away": 17
       },
+      "projected_diff": 7,
       "margin_tiebreaker": {
-        "prob_over_6": 63.4,
-        "prob_6_or_less": 36.6,
+        "prob_over_6": 57.9,
+        "prob_6_or_less": 42.1,
         "recommendation": "MAS_DE_6"
       },
+      "actual_score": {
+        "home": 10,
+        "away": 17
+      },
+      "actual_margin_home": -7,
+      "model_hit_winner": false,
+      "model_hit_margin_6": true,
       "confidence": "VENTAJA",
       "upset_alert": false,
       "vegas_spread_home": 7.0,
@@ -779,14 +960,22 @@
       "predicted_winner_name": "Buccaneers",
       "predicted_margin_home": -4.26,
       "projected_score": {
-        "home": 18.1,
-        "away": 22.4
+        "home": 17,
+        "away": 21
       },
+      "projected_diff": 4,
       "margin_tiebreaker": {
-        "prob_over_6": 60.8,
-        "prob_6_or_less": 39.2,
+        "prob_over_6": 57.3,
+        "prob_6_or_less": 42.7,
         "recommendation": "MAS_DE_6"
       },
+      "actual_score": {
+        "home": 9,
+        "away": 26
+      },
+      "actual_margin_home": -17,
+      "model_hit_winner": true,
+      "model_hit_margin_6": true,
       "confidence": "VENTAJA",
       "upset_alert": false,
       "vegas_spread_home": -3.0,
@@ -900,14 +1089,22 @@
       "predicted_winner_name": "Ravens",
       "predicted_margin_home": 4.15,
       "projected_score": {
-        "home": 23.3,
-        "away": 19.2
+        "home": 24,
+        "away": 20
       },
+      "projected_diff": 4,
       "margin_tiebreaker": {
-        "prob_over_6": 60.5,
-        "prob_6_or_less": 39.5,
+        "prob_over_6": 57.2,
+        "prob_6_or_less": 42.8,
         "recommendation": "MAS_DE_6"
       },
+      "actual_score": {
+        "home": 23,
+        "away": 20
+      },
+      "actual_margin_home": 3,
+      "model_hit_winner": true,
+      "model_hit_margin_6": false,
       "confidence": "VOLADO",
       "upset_alert": false,
       "vegas_spread_home": 3.0,
@@ -1021,14 +1218,22 @@
       "predicted_winner_name": "Chargers",
       "predicted_margin_home": -5.35,
       "projected_score": {
-        "home": 18.6,
-        "away": 23.9
+        "home": 18,
+        "away": 24
       },
+      "projected_diff": 6,
       "margin_tiebreaker": {
-        "prob_over_6": 61.8,
-        "prob_6_or_less": 38.2,
+        "prob_over_6": 62.3,
+        "prob_6_or_less": 37.7,
         "recommendation": "MAS_DE_6"
       },
+      "actual_score": {
+        "home": 20,
+        "away": 22
+      },
+      "actual_margin_home": -2,
+      "model_hit_winner": true,
+      "model_hit_margin_6": false,
       "confidence": "VENTAJA",
       "upset_alert": false,
       "vegas_spread_home": -4.5,
@@ -1152,14 +1357,22 @@
       "predicted_winner_name": "Saints",
       "predicted_margin_home": 10.22,
       "projected_score": {
-        "home": 27.4,
-        "away": 17.1
+        "home": 27,
+        "away": 17
       },
+      "projected_diff": 10,
       "margin_tiebreaker": {
-        "prob_over_6": 71.0,
-        "prob_6_or_less": 29.0,
+        "prob_over_6": 72.1,
+        "prob_6_or_less": 27.9,
         "recommendation": "MAS_DE_6"
       },
+      "actual_score": {
+        "home": 41,
+        "away": 16
+      },
+      "actual_margin_home": 25,
+      "model_hit_winner": true,
+      "model_hit_margin_6": true,
       "confidence": "SEGURO",
       "upset_alert": false,
       "vegas_spread_home": 7.5,
@@ -1273,14 +1486,22 @@
       "predicted_winner_name": "Jets",
       "predicted_margin_home": 5.79,
       "projected_score": {
-        "home": 23.6,
-        "away": 17.9
+        "home": 23,
+        "away": 17
       },
+      "projected_diff": 6,
       "margin_tiebreaker": {
-        "prob_over_6": 62.8,
-        "prob_6_or_less": 37.2,
+        "prob_over_6": 57.1,
+        "prob_6_or_less": 42.9,
         "recommendation": "MAS_DE_6"
       },
+      "actual_score": {
+        "home": 34,
+        "away": 0
+      },
+      "actual_margin_home": 34,
+      "model_hit_winner": true,
+      "model_hit_margin_6": true,
       "confidence": "VENTAJA",
       "upset_alert": false,
       "vegas_spread_home": 2.5,
@@ -1409,14 +1630,22 @@
       "predicted_winner_name": "Panthers",
       "predicted_margin_home": -4.97,
       "projected_score": {
-        "home": 18.8,
-        "away": 23.7
+        "home": 19,
+        "away": 24
       },
+      "projected_diff": 5,
       "margin_tiebreaker": {
-        "prob_over_6": 61.4,
-        "prob_6_or_less": 38.6,
+        "prob_over_6": 61.7,
+        "prob_6_or_less": 38.3,
         "recommendation": "MAS_DE_6"
       },
+      "actual_score": {
+        "home": 6,
+        "away": 16
+      },
+      "actual_margin_home": -10,
+      "model_hit_winner": true,
+      "model_hit_margin_6": true,
       "confidence": "VENTAJA",
       "upset_alert": false,
       "vegas_spread_home": -3.0,
@@ -1545,14 +1774,22 @@
       "predicted_winner_name": "Raiders",
       "predicted_margin_home": 1.57,
       "projected_score": {
-        "home": 27.0,
-        "away": 25.5
+        "home": 27,
+        "away": 25
       },
+      "projected_diff": 2,
       "margin_tiebreaker": {
-        "prob_over_6": 59.0,
-        "prob_6_or_less": 41.0,
+        "prob_over_6": 56.5,
+        "prob_6_or_less": 43.5,
         "recommendation": "MAS_DE_6"
       },
+      "actual_score": {
+        "home": 16,
+        "away": 10
+      },
+      "actual_margin_home": 6,
+      "model_hit_winner": true,
+      "model_hit_margin_6": false,
       "confidence": "VOLADO",
       "upset_alert": false,
       "vegas_spread_home": 2.5,
@@ -1661,14 +1898,22 @@
       "predicted_winner_name": "49ers",
       "predicted_margin_home": -1.09,
       "projected_score": {
-        "home": 23.2,
-        "away": 24.3
+        "home": 23,
+        "away": 24
       },
+      "projected_diff": 1,
       "margin_tiebreaker": {
-        "prob_over_6": 59.5,
-        "prob_6_or_less": 40.5,
+        "prob_over_6": 54.2,
+        "prob_6_or_less": 45.8,
         "recommendation": "MAS_DE_6"
       },
+      "actual_score": {
+        "home": 20,
+        "away": 9
+      },
+      "actual_margin_home": 11,
+      "model_hit_winner": false,
+      "model_hit_margin_6": true,
       "confidence": "VOLADO",
       "upset_alert": false,
       "vegas_spread_home": -1.5,
@@ -1782,14 +2027,22 @@
       "predicted_winner_name": "Jaguars",
       "predicted_margin_home": -4.22,
       "projected_score": {
-        "home": 26.6,
-        "away": 30.9
+        "home": 27,
+        "away": 31
       },
+      "projected_diff": 4,
       "margin_tiebreaker": {
-        "prob_over_6": 61.7,
-        "prob_6_or_less": 38.3,
+        "prob_over_6": 62.1,
+        "prob_6_or_less": 37.9,
         "recommendation": "MAS_DE_6"
       },
+      "actual_score": {
+        "home": 24,
+        "away": 30
+      },
+      "actual_margin_home": -6,
+      "model_hit_winner": true,
+      "model_hit_margin_6": false,
       "confidence": "VENTAJA",
       "upset_alert": false,
       "vegas_spread_home": -3.0,
@@ -1903,14 +2156,19 @@
       "predicted_winner_name": "Lions",
       "predicted_margin_home": 10.26,
       "projected_score": {
-        "home": 30.4,
-        "away": 20.1
+        "home": 30,
+        "away": 20
       },
+      "projected_diff": 10,
       "margin_tiebreaker": {
-        "prob_over_6": 70.8,
-        "prob_6_or_less": 29.2,
+        "prob_over_6": 71.8,
+        "prob_6_or_less": 28.2,
         "recommendation": "MAS_DE_6"
       },
+      "actual_score": null,
+      "actual_margin_home": null,
+      "model_hit_winner": null,
+      "model_hit_margin_6": null,
       "confidence": "SEGURO",
       "upset_alert": false,
       "vegas_spread_home": 7.0,

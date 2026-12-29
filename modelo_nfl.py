@@ -496,12 +496,59 @@ def make_ensemble():
     return ridge, xgb
 
 
+COMMON_NFL_SCORES = {
+    0, 3, 6, 7, 10, 13, 14, 16, 17, 20, 21, 23, 24,
+    27, 28, 30, 31, 34, 35, 38, 41, 42
+}
+FORBIDDEN_NFL_SCORES = {1, 2, 4, 5}
+KEY_MARGIN_BONUS = {3: -0.6, 7: -0.55, 6: -0.35, 10: -0.4, 14: -0.25, 13: -0.1, 17: -0.15}
+
+
+def pick_realistic_nfl_score(total_est, pred_margin):
+    """Convierte total y margen proyectado a un marcador entero realista de NFL."""
+    target_total = float(np.clip(total_est, 24.0, 62.0))
+    target_margin = float(pred_margin)
+    home_wins = target_margin >= 0
+
+    best_pair = (20, 17) if home_wins else (17, 20)
+    best_cost = 1e9
+
+    max_pts = min(55, int(round(target_total * 0.85)) + 10)
+    for h in range(0, max_pts + 1):
+        if h in FORBIDDEN_NFL_SCORES:
+            continue
+        h_pen = 0.0 if h in COMMON_NFL_SCORES else 1.2
+        for a in range(0, max_pts + 1):
+            if a in FORBIDDEN_NFL_SCORES:
+                continue
+            if home_wins and h <= a:
+                continue
+            if (not home_wins) and a <= h:
+                continue
+            a_pen = 0.0 if a in COMMON_NFL_SCORES else 1.2
+            diff = h - a
+            tot = h + a
+            m_pen = KEY_MARGIN_BONUS.get(abs(diff), 0.15)
+            cost = (
+                1.6 * abs(diff - target_margin)
+                + 0.7 * abs(tot - target_total)
+                + h_pen + a_pen + m_pen
+            )
+            if cost < best_cost:
+                best_cost = cost
+                best_pair = (h, a)
+
+    return int(best_pair[0]), int(best_pair[1]), int(abs(best_pair[0] - best_pair[1]))
+
+
 def evaluate_feature_set(hist, feature_list):
     X = hist[feature_list].fillna(0.0)
     y = hist["result"].astype(float)
+    totals = hist["total_line"].fillna(44.5).values if "total_line" in hist.columns else np.full(len(hist), 44.5)
     split = int(len(hist) * 0.80)
     X_tr, X_val = X.iloc[:split], X.iloc[split:]
     y_tr, y_val = y.iloc[:split], y.iloc[split:]
+    tot_val = totals[split:]
 
     ridge, xgb = make_ensemble()
     ridge.fit(X_tr, y_tr)
@@ -530,31 +577,49 @@ def evaluate_feature_set(hist, feature_list):
     platt_probs = cal_lr.predict_proba(val_pred.reshape(-1, 1))[:, 1]
     brier_platt = float(brier_score_loss(y_val_bin, platt_probs))
 
+    # Comparativa margin_tiebreaker (>6 vs <=6): Normal MC vs Empirico (LOO)
+    rng_cmp = np.random.default_rng(42)
+    actual_gt6 = np.abs(y_val.values) > 6
+    hits_norm, hits_emp = [], []
+    for i in range(len(val_pred)):
+        pm = float(val_pred[i])
+        sims_n = rng_cmp.normal(loc=pm, scale=sigma, size=4000)
+        hits_norm.append((np.mean(np.abs(sims_n) > 6.5) >= 0.5) == bool(actual_gt6[i]))
+
+        res_pool = np.delete(residuals, i)
+        scale = float(np.clip(1.0 + (tot_val[i] - 44.5) * 0.008, 0.90, 1.12))
+        sims_e = np.rint(pm + rng_cmp.choice(res_pool, size=4000, replace=True) * scale)
+        hits_emp.append((np.mean(np.abs(sims_e) > 6) >= 0.5) == bool(actual_gt6[i]))
+
     return {
         "val_acc": val_acc,
         "val_mae": val_mae,
         "sigma": sigma,
+        "residuals": residuals,
         "brier_raw": brier_raw,
         "brier_platt": brier_platt,
-        "cal_model": cal_lr
+        "cal_model": cal_lr,
+        "margin_6_acc_normal": float(np.mean(hits_norm) * 100.0),
+        "margin_6_acc_empirical": float(np.mean(hits_emp) * 100.0)
     }
 
 
-def compute_season_record(df, current_season, features):
-    """Track record semanal walk-forward de la temporada actual (sin fuga temporal)."""
+def compute_season_record(df, current_season, features, empirical_residuals):
+    """Track record semanal walk-forward e historial por semana (sin fuga temporal)."""
     season_games = df[df["season"] == current_season].copy()
     finished = season_games[season_games["result"].notna()].copy()
     if finished.empty:
         return {
-            "season": current_season,
+            "season": int(current_season),
             "season_correct": 0,
             "season_total": 0,
             "season_accuracy_pct": 0.0,
+            "season_correct_margin_6": 0,
             "last_completed_week": None,
             "last_week_correct": 0,
             "last_week_total": 0,
             "last_week_accuracy_pct": 0.0
-        }
+        }, []
 
     # Semana mas reciente completamente terminada
     week_unplayed = season_games.groupby("week")["home_score"].apply(lambda s: s.isna().sum())
@@ -562,9 +627,12 @@ def compute_season_record(df, current_season, features):
     last_completed_week = completed_weeks[-1] if completed_weeks else int(finished["week"].max())
 
     total_correct = 0
+    total_correct_m6 = 0
     total_games = 0
     last_week_correct = 0
     last_week_total = 0
+    season_history = []
+    rng_wf = np.random.default_rng(1000 + int(current_season))
 
     for wk in sorted(finished["week"].unique()):
         train_df = df[
@@ -580,31 +648,55 @@ def compute_season_record(df, current_season, features):
         y_tr = train_df["result"].astype(float)
         X_te = test_df[features].fillna(0.0)
         y_te = test_df["result"].astype(float).values
+        tot_te = test_df["total_line"].fillna(44.5).values if "total_line" in test_df.columns else np.full(len(test_df), 44.5)
 
         ridge.fit(X_tr, y_tr)
         xgb.fit(X_tr, y_tr)
         preds = 0.55 * ridge.predict(X_te) + 0.45 * xgb.predict(X_te)
 
-        # Excluir empates exactos del conteo o contar como acierto/fallo estandar
         hits = int(np.sum((preds > 0) == (y_te > 0)))
         n = int(len(y_te))
+        wk_mae = float(np.mean(np.abs(y_te - preds)))
+
+        # Acierto en margen > 6 vs <= 6 usando muestreo empirico de residuos
+        m6_hits = 0
+        for idx_g in range(n):
+            scale = float(np.clip(1.0 + (tot_te[idx_g] - 44.5) * 0.008, 0.90, 1.12))
+            sims_e = np.rint(preds[idx_g] + rng_wf.choice(empirical_residuals, size=2000, replace=True) * scale)
+            pred_gt6 = bool(np.mean(np.abs(sims_e) > 6) >= 0.5)
+            actual_gt6 = bool(abs(y_te[idx_g]) > 6)
+            if pred_gt6 == actual_gt6:
+                m6_hits += 1
+
         total_correct += hits
+        total_correct_m6 += m6_hits
         total_games += n
 
         if int(wk) == last_completed_week:
             last_week_correct = hits
             last_week_total = n
 
-    return {
+        season_history.append({
+            "week": int(wk),
+            "games_played": n,
+            "correct_winners": hits,
+            "accuracy_pct": round(hits / n * 100.0, 1) if n > 0 else 0.0,
+            "correct_margin_6": m6_hits,
+            "mae_pts": round(wk_mae, 2)
+        })
+
+    season_record = {
         "season": int(current_season),
         "season_correct": int(total_correct),
         "season_total": int(total_games),
         "season_accuracy_pct": round(total_correct / total_games * 100.0, 1) if total_games > 0 else 0.0,
+        "season_correct_margin_6": int(total_correct_m6),
         "last_completed_week": int(last_completed_week),
         "last_week_correct": int(last_week_correct),
         "last_week_total": int(last_week_total),
         "last_week_accuracy_pct": round(last_week_correct / last_week_total * 100.0, 1) if last_week_total > 0 else 0.0
     }
+    return season_record, season_history
 
 
 def compute_consensus(model_home_prob, pred_margin, vegas_val, nfelo_home_prob):
@@ -701,6 +793,7 @@ def main():
     val_acc = best_eval["val_acc"]
     val_mae = best_eval["val_mae"]
     sigma = best_eval["sigma"]
+    empirical_residuals = best_eval["residuals"]
     brier_before = base_eval["brier_raw"]
     brier_platt = best_eval["brier_platt"]
     brier_raw_selected = best_eval["brier_raw"]
@@ -715,8 +808,8 @@ def main():
     ridge.fit(X, y)
     xgb.fit(X, y)
 
-    # Track record semanal walk-forward de la temporada actual
-    season_record = compute_season_record(df, current_season, features)
+    # Track record semanal walk-forward e historial por semana de la temporada actual
+    season_record, season_history = compute_season_record(df, current_season, features, empirical_residuals)
 
     # Detectar semana activa actual
     season_df = df[df["season"] == current_season].copy()
@@ -742,23 +835,31 @@ def main():
         p_xgb = float(xgb.predict(x_row)[0])
         pred_margin = 0.55 * p_ridge + 0.45 * p_xgb
 
-        # 10,000 simulaciones Monte Carlo
-        sims = rng.normal(loc=pred_margin, scale=sigma, size=10000)
-        mc_home_prob = float(np.mean(sims > 0) * 100.0)
+        # Clima real del estadio (se consulta antes del MC para ajustar dispersion)
+        weather = fetch_stadium_weather(row, weather_cache)
+        weather_impact = weather["weather_impact"]
+        total_est = float(row["total_line"]) if ("total_line" in row and pd.notna(row["total_line"])) else 44.5
+
+        # 10,000 simulaciones Monte Carlo con residuos empiricos reales (captura key numbers enteros NFL)
+        weather_mult = 1.06 if weather_impact == "ALTO" else (1.02 if weather_impact == "MODERADO" else 1.0)
+        scale_factor = float(np.clip((1.0 + (total_est - 44.5) * 0.008) * weather_mult, 0.90, 1.15))
+        emp_sims = np.rint(pred_margin + rng.choice(empirical_residuals, size=10000, replace=True) * scale_factor)
+
+        # Mantener intactas las probabilidades de ganador calibradas con Platt
         if use_platt:
             home_win_prob = float(cal_model.predict_proba(np.array([[pred_margin]]))[0, 1] * 100.0)
         else:
-            home_win_prob = mc_home_prob
+            home_win_prob = float(np.mean(emp_sims > 0) * 100.0)
         home_win_prob = round(float(np.clip(home_win_prob, 1.0, 99.0)), 1)
         away_win_prob = round(100.0 - home_win_prob, 1)
 
         # Probabilidad de desempate: mas de 6 pts (>=7) vs 6 o menos (<=6)
-        prob_gt_6 = round(float(np.mean(np.abs(sims) > 6.5) * 100.0), 1)
+        prob_gt_6 = round(float(np.mean(np.abs(emp_sims) > 6) * 100.0), 1)
         prob_le_6 = round(100.0 - prob_gt_6, 1)
+        margin_rec = "MAS_DE_6" if prob_gt_6 >= 50.0 else "6_O_MENOS"
 
-        total_est = float(row["total_line"]) if ("total_line" in row and pd.notna(row["total_line"])) else 44.5
-        proj_home = round(max(3.0, (total_est + pred_margin) / 2.0), 1)
-        proj_away = round(max(3.0, (total_est - pred_margin) / 2.0), 1)
+        # Marcador entero realista de NFL coherente con predicted_margin_home y total_line
+        proj_home, proj_away, proj_diff = pick_realistic_nfl_score(total_est, pred_margin)
 
         fav_prob = max(home_win_prob, away_win_prob)
         if fav_prob >= 70.0:
@@ -812,14 +913,26 @@ def main():
             "away": injuries_by_team.get(a_code, [])
         }
 
-        # Clima real del estadio
-        weather = fetch_stadium_weather(row, weather_cache)
+        # Resultado real y acierto para partidos terminados
+        is_final = pd.notna(row["home_score"]) and pd.notna(row["away_score"])
+        if is_final:
+            hs_int = int(round(float(row["home_score"])))
+            as_int = int(round(float(row["away_score"])))
+            actual_score = {"home": hs_int, "away": as_int}
+            actual_margin_home = hs_int - as_int
+            model_hit_winner = bool((pred_margin >= 0) == (actual_margin_home > 0)) if actual_margin_home != 0 else False
+            model_hit_margin_6 = bool((margin_rec == "MAS_DE_6") == (abs(actual_margin_home) > 6))
+        else:
+            actual_score = None
+            actual_margin_home = None
+            model_hit_winner = None
+            model_hit_margin_6 = None
 
         predictions.append({
             "game_id": str(row["game_id"]),
             "gameday": row["gameday"].strftime("%Y-%m-%d") if pd.notna(row["gameday"]) else "",
             "gametime": str(row["gametime"]) if "gametime" in row and pd.notna(row["gametime"]) else "",
-            "status": "FINAL" if pd.notna(row["home_score"]) else "PROGRAMADO",
+            "status": "FINAL" if is_final else "PROGRAMADO",
             "home_abbr": h_code,
             "home_name": TEAM_NICKNAMES.get(h_code, h_code),
             "away_abbr": a_code,
@@ -840,17 +953,22 @@ def main():
             "predicted_winner_name": TEAM_NICKNAMES.get(winner_code, winner_code),
             "predicted_margin_home": round(float(pred_margin), 2),
             "projected_score": {"home": proj_home, "away": proj_away},
+            "projected_diff": proj_diff,
             "margin_tiebreaker": {
                 "prob_over_6": prob_gt_6,
                 "prob_6_or_less": prob_le_6,
-                "recommendation": "MAS_DE_6" if prob_gt_6 >= 50.0 else "6_O_MENOS"
+                "recommendation": margin_rec
             },
+            "actual_score": actual_score,
+            "actual_margin_home": actual_margin_home,
+            "model_hit_winner": model_hit_winner,
+            "model_hit_margin_6": model_hit_margin_6,
             "confidence": confidence,
             "upset_alert": upset_alert,
             "vegas_spread_home": round(vegas_val, 1) if vegas_val is not None else None,
             "injuries": game_injuries,
             "weather": weather,
-            "weather_impact": weather["weather_impact"],
+            "weather_impact": weather_impact,
             "factors": factors
         })
 
@@ -867,9 +985,12 @@ def main():
             "brier_score_before": round(brier_before, 5),
             "brier_score_after": round(brier_after, 5),
             "calibration_method": "platt_sigmoid" if use_platt else "normal_sigma",
-            "qb_elo_in_ensemble": qb_elo_in_ensemble
+            "qb_elo_in_ensemble": qb_elo_in_ensemble,
+            "margin_6_acc_normal_pct": round(best_eval["margin_6_acc_normal"], 1),
+            "margin_6_acc_empirical_pct": round(best_eval["margin_6_acc_empirical"], 1)
         },
         "season_record": season_record,
+        "season_history": season_history,
         "games": predictions
     }
 
@@ -883,11 +1004,13 @@ def main():
     )
     print(
         f"Validacion: acc={val_acc:.1f}%, MAE={val_mae:.2f} pts, "
-        f"Brier {brier_before:.5f} -> {brier_after:.5f} ({'Platt' if use_platt else 'Sigma'})"
+        f"Brier {brier_before:.5f} -> {brier_after:.5f} ({'Platt' if use_platt else 'Sigma'}) | "
+        f"Margin-6 Normal={best_eval['margin_6_acc_normal']:.1f}% vs Empirico={best_eval['margin_6_acc_empirical']:.1f}%"
     )
     print(
         f"Season Record {current_season}: {season_record['season_correct']}/{season_record['season_total']} "
-        f"({season_record['season_accuracy_pct']}%) | Ultima semana completa (W{season_record['last_completed_week']}): "
+        f"({season_record['season_accuracy_pct']}%) | Margin-6={season_record['season_correct_margin_6']}/{season_record['season_total']} | "
+        f"Ultima semana completa (W{season_record['last_completed_week']}): "
         f"{season_record['last_week_correct']}/{season_record['last_week_total']} ({season_record['last_week_accuracy_pct']}%)"
     )
 
