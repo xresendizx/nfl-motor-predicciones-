@@ -13,10 +13,13 @@ jobs:
     runs-on: ubuntu-latest
     steps:
       - name: Descargar repositorio
-        uses: actions/checkout@v4
+        uses: actions/checkout@v7
+        with:
+          ref: main
+          fetch-depth: 0
 
       - name: Configurar Python
-        uses: actions/setup-python@v5
+        uses: actions/setup-python@v7
         with:
           python-version: '3.11'
 
@@ -31,5 +34,11 @@ jobs:
           git config user.name "Motor NFL Bot"
           git config user.email "actions@github.com"
           git add predicciones.json
-          git diff --staged --quiet || git commit -m "Actualizacion semanal de predicciones NFL"
-          git push
+          if git diff --staged --quiet; then
+            echo "Sin cambios en predicciones.json"
+            exit 0
+          fi
+          git commit -m "Actualizacion semanal de predicciones NFL"
+          git fetch origin main
+          git rebase -X theirs origin/main
+          git push origin main
